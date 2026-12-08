@@ -1,0 +1,25 @@
+name: notebooks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  execute:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Execute every notebook
+        run: |
+          for nb in $(find . -name "*.ipynb" -not -path "*/.ipynb_checkpoints/*" | sort); do
+            echo "::group::$nb"
+            jupyter nbconvert --to notebook --execute --output-dir /tmp/executed "$nb"
+            echo "::endgroup::"
+          done
