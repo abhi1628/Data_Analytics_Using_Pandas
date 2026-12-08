@@ -1,0 +1,601 @@
+customer_id,name,city,state,segment,signup_date
+1001,Aditya Nair,Kolkata,West Bengal,small business,2023-06-14
+1002,Kabir Das,Pune,Maharashtra,consumer,2022-12-25
+1003,Aarav Patel,Delhi,Delhi,consumer,2023-01-07
+1004,Ananya Patel,Ahmedabad,Gujarat,consumer,2023-05-02
+1005,Aarav Bose,Indore,Madhya Pradesh,corporate,2023-07-15
+1006,Vikram Nair,Pune,Maharashtra,consumer,2023-01-04
+1007,Kabir Gupta,Mumbai,Maharashtra,consumer,2022-10-07
+1008,Rohan Kulkarni,Pune,Maharashtra,consumer,2022-05-12
+1009,Siddharth Bose,Delhi,Delhi,consumer,2023-03-03
+1010,Kabir Reddy,Pune,Maharashtra,consumer,2022-02-20
+1011,Rohan Joshi,Hyderabad,Telangana,consumer,2022-11-29
+1012,Ishaan Verma,Hyderabad,Telangana,consumer,2023-02-13
+1013,Ishaan Patel,Mumbai,Maharashtra,consumer,2022-02-11
+1014,Kabir Singh,Chennai,Tamil Nadu,small business,2023-03-29
+1015,Pooja Joshi,Mumbai,Maharashtra,consumer,2022-06-11
+1016,Vivaan Singh,Bengaluru,Karnataka,small business,2023-02-14
+1017,Vikram Singh,Indore,Madhya Pradesh,consumer,2024-04-27
+1018,Siddharth Singh,Ahmedabad,Gujarat,consumer,2022-09-20
+1019,Kabir Menon,Hyderabad,Telangana,consumer,2023-03-09
+1020,Priya Bose,Delhi,Delhi,consumer,2023-01-31
+1021,Vivaan Reddy,Pune,Maharashtra,consumer,2023-02-28
+1022,Pooja Nair,Bengaluru,Karnataka,consumer,2022-06-24
+1023,Zara Kulkarni,Delhi,Delhi,consumer,2022-09-25
+1024,Ananya Khan,Lucknow,Uttar Pradesh,small business,2023-07-12
+1025,Neha Bose,Pune,Maharashtra,small business,2023-07-31
+1026,Kavya Joshi,Delhi,Delhi,corporate,2023-04-30
+1027,Rahul Iyer,Jaipur,Rajasthan,consumer,2022-12-21
+1028,Kabir Gupta,Delhi,Delhi,consumer,2023-09-24
+1029,Aarav Joshi,Delhi,Delhi,small business,2022-09-20
+1030,Aditya Kulkarni,Mumbai,Maharashtra,small business,2023-03-29
+1031,Aditya Kulkarni,Bengaluru,Karnataka,consumer,2023-05-01
+1032,Vikram Kulkarni,Delhi,Delhi,consumer,2022-04-03
+1033,Neha Das,Lucknow,Uttar Pradesh,consumer,2023-08-01
+1034,Meera Sharma,Delhi,Delhi,corporate,2022-07-22
+1035,Saanvi Verma,Ahmedabad,Gujarat,consumer,2022-04-25
+1036,Kavya Kulkarni,Bengaluru,Karnataka,small business,2022-06-10
+1037,Riya Das,Bengaluru,Karnataka,consumer,2022-07-24
+1038,Diya Khan,Indore,Madhya Pradesh,consumer,2023-03-21
+1039,Aditya Bose,Lucknow,Uttar Pradesh,consumer,2023-05-12
+1040,Aarav Sharma,Mumbai,Maharashtra,consumer,2022-08-18
+1041,Arjun Verma,Delhi,Delhi,corporate,2022-12-02
+1042,Vikram Kulkarni,Pune,Maharashtra,consumer,2023-01-08
+1043,Ananya Menon,Kochi,Kerala,consumer,2023-02-23
+1044,Siddharth Gupta,Chennai,Tamil Nadu,consumer,2023-02-01
+1045,Priya Menon,Bengaluru,Karnataka,corporate,2023-03-08
+1046,Arjun Singh,Jaipur,Rajasthan,consumer,2022-12-20
+1047,Diya Iyer,Delhi,Delhi,small business,2023-02-05
+1048,Kabir Verma,Kolkata,West Bengal,consumer,2023-05-25
+1049,Ishaan Iyer,Pune,Maharashtra,small business,2022-09-04
+1050,Vikram Kulkarni,Mumbai,Maharashtra,small business,2022-04-27
+1051,Pooja Joshi,Kolkata,West Bengal,consumer,2022-12-27
+1052,Ananya Khan,Delhi,Delhi,small business,2022-01-18
+1053,Aarav Iyer,Delhi,Delhi,consumer,2022-12-07
+1054,Arjun Bose,Delhi,Delhi,consumer,2023-02-15
+1055,Kavya Menon,Delhi,Delhi,consumer,2022-07-20
+1056,Rohan Sharma,Chennai,Tamil Nadu,consumer,2024-01-26
+1057,Kabir Das,Delhi,Delhi,consumer,2022-02-18
+1058,Diya Bose,Bengaluru,Karnataka,consumer,2022-06-28
+1059,Siddharth Kulkarni,Pune,Maharashtra,consumer,2022-11-05
+1060,Ananya Khan,Chennai,Tamil Nadu,consumer,2022-08-29
+1061,Vivaan Reddy,Hyderabad,Telangana,corporate,2023-10-29
+1062,Neha Das,Bengaluru,Karnataka,corporate,2023-06-12
+1063,Saanvi Nair,Bengaluru,Karnataka,consumer,2022-11-27
+1064,Rahul Gupta,Kochi,Kerala,consumer,2023-08-28
+1065,Diya Sharma,Mumbai,Maharashtra,corporate,2022-02-03
+1066,Vikram Kulkarni,Delhi,Delhi,corporate,2023-10-01
+1067,Riya Gupta,Chennai,Tamil Nadu,consumer,2022-12-02
+1068,Pooja Das,Hyderabad,Telangana,consumer,2024-01-22
+1069,Kabir Mehta,Mumbai,Maharashtra,corporate,2022-05-16
+1070,Aditya Kulkarni,Delhi,Delhi,consumer,2023-02-24
+1071,Saanvi Khan,Mumbai,Maharashtra,consumer,2022-12-04
+1072,Riya Das,Mumbai,Maharashtra,corporate,2022-10-08
+1073,Rahul Sharma,Delhi,Delhi,small business,2022-12-22
+1074,Vikram Singh,Bengaluru,Karnataka,corporate,2022-11-25
+1075,Ishaan Bose,Lucknow,Uttar Pradesh,consumer,2023-02-21
+1076,Rahul Joshi,Mumbai,Maharashtra,consumer,2023-02-27
+1077,Arjun Verma,Kolkata,West Bengal,small business,2023-01-17
+1078,Aarav Menon,Bengaluru,Karnataka,consumer,2022-12-16
+1079,Rahul Patel,Hyderabad,Telangana,consumer,2022-02-27
+1080,Zara Patel,Pune,Maharashtra,small business,2023-08-04
+1081,Rohan Mehta,Jaipur,Rajasthan,consumer,2023-07-29
+1082,Ishaan Reddy,Bengaluru,Karnataka,consumer,2023-05-08
+1083,Meera Reddy,Bengaluru,Karnataka,consumer,2022-05-24
+1084,Pooja Patel,Chennai,Tamil Nadu,consumer,2022-05-23
+1085,Aditya Verma,Delhi,Delhi,small business,2022-04-02
+1086,Neha Nair,Bengaluru,Karnataka,consumer,2023-03-06
+1087,Riya Sharma,Mumbai,Maharashtra,small business,2022-05-25
+1088,Rohan Gupta,Kolkata,West Bengal,consumer,2022-12-17
+1089,Priya Patel,Mumbai,Maharashtra,small business,2023-01-18
+1090,Aarav Reddy,Delhi,Delhi,small business,2022-03-09
+1091,Pooja Menon,Pune,Maharashtra,small business,2022-10-31
+1092,Priya Bose,Mumbai,Maharashtra,consumer,2023-04-19
+1093,Vikram Joshi,Chennai,Tamil Nadu,small business,2022-10-03
+1094,Kabir Menon,Pune,Maharashtra,consumer,2022-10-10
+1095,Kabir Singh,Ahmedabad,Gujarat,consumer,2023-11-20
+1096,Pooja Gupta,Delhi,Delhi,small business,2022-06-26
+1097,Priya Joshi,Indore,Madhya Pradesh,small business,2022-06-16
+1098,Vivaan Bose,Chennai,Tamil Nadu,consumer,2023-09-15
+1099,Vikram Nair,Mumbai,Maharashtra,consumer,2023-07-03
+1100,Rahul Khan,Hyderabad,Telangana,consumer,2022-08-27
+1101,Kabir Patel,Pune,Maharashtra,small business,2022-05-26
+1102,Aditya Das,Bengaluru,Karnataka,consumer,2023-04-06
+1103,Saanvi Singh,Pune,Maharashtra,corporate,2022-04-19
+1104,Pooja Verma,Delhi,Delhi,corporate,2023-04-01
+1105,Aarav Menon,Hyderabad,Telangana,consumer,2023-02-09
+1106,Ananya Mehta,Chennai,Tamil Nadu,consumer,2022-05-14
+1107,Aditya Patel,Mumbai,Maharashtra,consumer,2023-05-29
+1108,Arjun Joshi,Kochi,Kerala,small business,2022-09-11
+1109,Saanvi Das,Delhi,Delhi,consumer,2023-02-06
+1110,Neha Bose,Bengaluru,Karnataka,small business,2022-06-30
+1111,Aarav Nair,Mumbai,Maharashtra,consumer,2022-01-29
+1112,Ananya Verma,Bengaluru,Karnataka,consumer,2022-03-12
+1113,Priya Gupta,Ahmedabad,Gujarat,consumer,2024-01-27
+1114,Vikram Joshi,Delhi,Delhi,small business,2022-05-18
+1115,Kavya Das,Jaipur,Rajasthan,consumer,2023-01-03
+1116,Ananya Bose,Hyderabad,Telangana,consumer,2022-12-18
+1117,Arjun Bose,Hyderabad,Telangana,small business,2022-10-20
+1118,Meera Menon,Kochi,Kerala,consumer,2022-11-01
+1119,Kavya Das,Chennai,Tamil Nadu,consumer,2022-11-17
+1120,Aarav Sharma,Mumbai,Maharashtra,consumer,2023-05-20
+1121,Ishaan Verma,Hyderabad,Telangana,small business,2022-01-01
+1122,Ishaan Singh,Hyderabad,Telangana,consumer,2023-04-14
+1123,Pooja Joshi,Jaipur,Rajasthan,consumer,2022-09-06
+1124,Neha Nair,Mumbai,Maharashtra,consumer,2022-08-23
+1125,Rohan Menon,Pune,Maharashtra,corporate,2022-08-12
+1126,Zara Singh,Kochi,Kerala,consumer,2022-09-11
+1127,Saanvi Menon,Chennai,Tamil Nadu,consumer,2022-04-29
+1128,Neha Patel,Pune,Maharashtra,consumer,2024-01-19
+1129,Arjun Mehta,Bengaluru,Karnataka,consumer,2022-06-27
+1130,Arjun Nair,Bengaluru,Karnataka,consumer,2022-11-13
+1131,Kabir Khan,Mumbai,Maharashtra,small business,2023-03-21
+1132,Arjun Sharma,Hyderabad,Telangana,consumer,2022-07-10
+1133,Diya Iyer,Mumbai,Maharashtra,consumer,2022-06-27
+1134,Aditya Patel,Mumbai,Maharashtra,consumer,2022-06-08
+1135,Meera Verma,Delhi,Delhi,consumer,2023-12-28
+1136,Kabir Menon,Delhi,Delhi,small business,2022-05-29
+1137,Vivaan Verma,Chennai,Tamil Nadu,consumer,2022-05-16
+1138,Ishaan Sharma,Kochi,Kerala,consumer,2022-10-26
+1139,Pooja Kulkarni,Delhi,Delhi,consumer,2022-09-05
+1140,Arjun Das,Pune,Maharashtra,consumer,2022-06-23
+1141,Vikram Sharma,Mumbai,Maharashtra,consumer,2023-01-17
+1142,Ishaan Reddy,Mumbai,Maharashtra,consumer,2023-03-23
+1143,Kabir Nair,Pune,Maharashtra,consumer,2023-07-04
+1144,Neha Reddy,Pune,Maharashtra,small business,2023-04-12
+1145,Priya Iyer,Kochi,Kerala,consumer,2023-08-23
+1146,Vivaan Mehta,Lucknow,Uttar Pradesh,small business,2022-06-20
+1147,Arjun Nair,Pune,Maharashtra,consumer,2022-12-15
+1148,Meera Patel,Ahmedabad,Gujarat,consumer,2023-03-03
+1149,Siddharth Kulkarni,Mumbai,Maharashtra,consumer,2022-06-26
+1150,Vivaan Bose,Hyderabad,Telangana,consumer,2023-01-08
+1151,Kabir Joshi,Delhi,Delhi,consumer,2024-04-14
+1152,Diya Patel,Delhi,Delhi,consumer,2022-03-27
+1153,Ishaan Joshi,Pune,Maharashtra,consumer,2023-04-12
+1154,Ishaan Khan,Chennai,Tamil Nadu,consumer,2023-02-05
+1155,Riya Das,Kochi,Kerala,consumer,2023-01-13
+1156,Rahul Das,Jaipur,Rajasthan,consumer,2023-02-07
+1157,Rohan Das,Jaipur,Rajasthan,consumer,2022-12-26
+1158,Aditya Joshi,Chennai,Tamil Nadu,consumer,2023-03-23
+1159,Diya Das,Indore,Madhya Pradesh,corporate,2023-02-16
+1160,Siddharth Kulkarni,Jaipur,Rajasthan,small business,2023-02-27
+1161,Zara Iyer,Hyderabad,Telangana,consumer,2022-06-26
+1162,Saanvi Kulkarni,Lucknow,Uttar Pradesh,consumer,2023-01-16
+1163,Riya Bose,Mumbai,Maharashtra,consumer,2022-05-14
+1164,Vikram Khan,Pune,Maharashtra,small business,2023-01-01
+1165,Rahul Iyer,Kochi,Kerala,consumer,2022-10-26
+1166,Pooja Iyer,Pune,Maharashtra,corporate,2023-01-21
+1167,Arjun Iyer,Mumbai,Maharashtra,consumer,2022-10-16
+1168,Meera Reddy,Bengaluru,Karnataka,consumer,2022-11-23
+1169,Kabir Joshi,Kolkata,West Bengal,consumer,2023-05-08
+1170,Vivaan Kulkarni,Hyderabad,Telangana,consumer,2023-06-14
+1171,Riya Iyer,Chennai,Tamil Nadu,consumer,2023-01-02
+1172,Kavya Sharma,Ahmedabad,Gujarat,small business,2022-11-09
+1173,Rahul Bose,Jaipur,Rajasthan,consumer,2022-10-09
+1174,Vivaan Nair,Mumbai,Maharashtra,consumer,2022-10-26
+1175,Rahul Bose,Lucknow,Uttar Pradesh,corporate,2022-01-07
+1176,Siddharth Patel,Hyderabad,Telangana,consumer,2023-05-28
+1177,Vikram Patel,Lucknow,Uttar Pradesh,consumer,2023-05-14
+1178,Kabir Khan,Bengaluru,Karnataka,consumer,2023-03-15
+1179,Zara Nair,Delhi,Delhi,consumer,2023-11-08
+1180,Zara Reddy,Mumbai,Maharashtra,small business,2022-11-19
+1181,Siddharth Singh,Kolkata,West Bengal,consumer,2022-11-19
+1182,Zara Mehta,Mumbai,Maharashtra,consumer,2022-10-15
+1183,Aarav Bose,Jaipur,Rajasthan,corporate,2022-12-26
+1184,Diya Khan,Pune,Maharashtra,consumer,2023-06-06
+1185,Kavya Mehta,Mumbai,Maharashtra,consumer,2022-12-14
+1186,Pooja Kulkarni,Kolkata,West Bengal,consumer,2022-02-02
+1187,Priya Verma,Chennai,Tamil Nadu,small business,2023-05-29
+1188,Kabir Das,Pune,Maharashtra,small business,2022-10-20
+1189,Saanvi Iyer,Mumbai,Maharashtra,consumer,2023-07-22
+1190,Priya Verma,Delhi,Delhi,consumer,2022-08-29
+1191,Zara Gupta,Lucknow,Uttar Pradesh,consumer,2023-05-19
+1192,Riya Nair,Bengaluru,Karnataka,consumer,2022-05-18
+1193,Aarav Singh,Ahmedabad,Gujarat,small business,2023-04-02
+1194,Pooja Menon,Indore,Madhya Pradesh,consumer,2022-01-01
+1195,Arjun Sharma,Jaipur,Rajasthan,consumer,2023-01-07
+1196,Neha Bose,Indore,Madhya Pradesh,consumer,2022-04-08
+1197,Vivaan Mehta,Bengaluru,Karnataka,small business,2022-08-27
+1198,Siddharth Iyer,Indore,Madhya Pradesh,small business,2023-07-10
+1199,Siddharth Mehta,Pune,Maharashtra,consumer,2023-08-14
+1200,Kavya Sharma,Pune,Maharashtra,consumer,2023-09-12
+1201,Priya Das,Kolkata,West Bengal,consumer,2022-06-19
+1202,Ananya Kulkarni,Indore,Madhya Pradesh,small business,2022-07-27
+1203,Ishaan Khan,Hyderabad,Telangana,consumer,2023-06-17
+1204,Saanvi Verma,Chennai,Tamil Nadu,consumer,2022-10-21
+1205,Meera Menon,Lucknow,Uttar Pradesh,consumer,2022-01-11
+1206,Kavya Mehta,Delhi,Delhi,small business,2022-05-17
+1207,Zara Menon,Lucknow,Uttar Pradesh,consumer,2022-05-30
+1208,Ishaan Das,Mumbai,Maharashtra,consumer,2023-04-19
+1209,Saanvi Iyer,Pune,Maharashtra,consumer,2024-05-07
+1210,Arjun Kulkarni,Jaipur,Rajasthan,consumer,2024-04-28
+1211,Rahul Iyer,Chennai,Tamil Nadu,consumer,2023-01-03
+1212,Meera Patel,Jaipur,Rajasthan,consumer,2023-03-31
+1213,Arjun Gupta,Bengaluru,Karnataka,consumer,2023-04-08
+1214,Ishaan Patel,Mumbai,Maharashtra,corporate,2023-03-28
+1215,Ishaan Bose,Hyderabad,Telangana,consumer,2023-01-28
+1216,Riya Kulkarni,Hyderabad,Telangana,small business,2022-12-24
+1217,Rohan Sharma,Mumbai,Maharashtra,consumer,2022-11-11
+1218,Diya Das,Hyderabad,Telangana,consumer,2022-11-07
+1219,Aditya Reddy,Ahmedabad,Gujarat,consumer,2022-04-17
+1220,Siddharth Mehta,Indore,Madhya Pradesh,consumer,2022-07-20
+1221,Arjun Bose,Hyderabad,Telangana,consumer,2023-05-22
+1222,Diya Mehta,Chennai,Tamil Nadu,consumer,2022-05-17
+1223,Vivaan Bose,Hyderabad,Telangana,consumer,2023-01-14
+1224,Arjun Joshi,Bengaluru,Karnataka,small business,2022-04-12
+1225,Aarav Das,Chennai,Tamil Nadu,consumer,2022-07-10
+1226,Arjun Bose,Bengaluru,Karnataka,small business,2022-03-09
+1227,Diya Kulkarni,Chennai,Tamil Nadu,small business,2023-06-08
+1228,Siddharth Khan,Hyderabad,Telangana,consumer,2023-08-03
+1229,Rohan Kulkarni,Hyderabad,Telangana,consumer,2023-01-28
+1230,Zara Patel,Jaipur,Rajasthan,small business,2022-02-22
+1231,Meera Menon,Pune,Maharashtra,consumer,2023-01-17
+1232,Riya Khan,Pune,Maharashtra,consumer,2023-03-18
+1233,Siddharth Iyer,Delhi,Delhi,consumer,2023-02-06
+1234,Ananya Reddy,Kochi,Kerala,consumer,2022-10-16
+1235,Pooja Patel,Hyderabad,Telangana,consumer,2023-07-10
+1236,Diya Singh,Mumbai,Maharashtra,small business,2023-02-13
+1237,Siddharth Gupta,Delhi,Delhi,small business,2023-04-05
+1238,Siddharth Verma,Kolkata,West Bengal,consumer,2022-11-04
+1239,Diya Bose,Pune,Maharashtra,small business,2023-08-03
+1240,Siddharth Menon,Ahmedabad,Gujarat,small business,2022-03-25
+1241,Rohan Sharma,Kochi,Kerala,consumer,2023-05-02
+1242,Ananya Bose,Kochi,Kerala,corporate,2022-01-15
+1243,Kavya Khan,Bengaluru,Karnataka,consumer,2023-01-09
+1244,Ishaan Nair,Delhi,Delhi,consumer,2023-05-16
+1245,Priya Sharma,Pune,Maharashtra,consumer,2022-01-31
+1246,Diya Joshi,Pune,Maharashtra,corporate,2023-01-26
+1247,Aarav Reddy,Mumbai,Maharashtra,consumer,2023-08-30
+1248,Rahul Patel,Jaipur,Rajasthan,small business,2023-08-26
+1249,Pooja Gupta,Delhi,Delhi,consumer,2023-08-10
+1250,Meera Verma,Delhi,Delhi,consumer,2022-02-11
+1251,Zara Khan,Lucknow,Uttar Pradesh,small business,2023-09-06
+1252,Meera Nair,Mumbai,Maharashtra,small business,2024-01-01
+1253,Aditya Gupta,Mumbai,Maharashtra,small business,2023-02-20
+1254,Siddharth Das,Delhi,Delhi,consumer,2023-08-01
+1255,Rahul Iyer,Jaipur,Rajasthan,consumer,2022-08-04
+1256,Aarav Mehta,Mumbai,Maharashtra,small business,2023-03-06
+1257,Vikram Singh,Pune,Maharashtra,small business,2022-07-19
+1258,Riya Singh,Kochi,Kerala,consumer,2023-02-10
+1259,Vivaan Nair,Lucknow,Uttar Pradesh,consumer,2022-01-27
+1260,Saanvi Nair,Kolkata,West Bengal,consumer,2022-02-01
+1261,Vikram Nair,Pune,Maharashtra,consumer,2023-05-16
+1262,Saanvi Menon,Kolkata,West Bengal,corporate,2023-01-02
+1263,Ananya Kulkarni,Indore,Madhya Pradesh,small business,2022-06-14
+1264,Vikram Das,Kolkata,West Bengal,consumer,2023-07-14
+1265,Meera Reddy,Chennai,Tamil Nadu,consumer,2022-08-16
+1266,Rahul Kulkarni,Kolkata,West Bengal,small business,2022-11-21
+1267,Rahul Verma,Lucknow,Uttar Pradesh,small business,2022-12-23
+1268,Rahul Singh,Bengaluru,Karnataka,consumer,2022-09-02
+1269,Priya Patel,Kolkata,West Bengal,consumer,2022-10-25
+1270,Siddharth Joshi,Hyderabad,Telangana,consumer,2023-01-28
+1271,Zara Kulkarni,Hyderabad,Telangana,consumer,2022-10-14
+1272,Rahul Menon,Bengaluru,Karnataka,small business,2022-12-22
+1273,Rohan Mehta,Bengaluru,Karnataka,consumer,2023-06-25
+1274,Aditya Das,Mumbai,Maharashtra,consumer,2022-08-23
+1275,Rohan Gupta,Jaipur,Rajasthan,consumer,2022-03-25
+1276,Ishaan Patel,Chennai,Tamil Nadu,consumer,2023-01-05
+1277,Riya Kulkarni,Hyderabad,Telangana,consumer,2023-03-06
+1278,Priya Mehta,Delhi,Delhi,consumer,2022-09-05
+1279,Pooja Singh,Chennai,Tamil Nadu,consumer,2023-02-14
+1280,Priya Khan,Mumbai,Maharashtra,consumer,2022-09-24
+1281,Vivaan Mehta,Bengaluru,Karnataka,consumer,2022-07-27
+1282,Arjun Das,Chennai,Tamil Nadu,consumer,2023-03-07
+1283,Riya Singh,Delhi,Delhi,consumer,2022-10-23
+1284,Vivaan Das,Delhi,Delhi,consumer,2022-10-20
+1285,Ishaan Kulkarni,Hyderabad,Telangana,consumer,2022-09-28
+1286,Vivaan Patel,Mumbai,Maharashtra,consumer,2023-01-28
+1287,Pooja Mehta,Mumbai,Maharashtra,consumer,2022-03-11
+1288,Meera Bose,Pune,Maharashtra,consumer,2023-01-08
+1289,Saanvi Singh,Delhi,Delhi,consumer,2022-12-20
+1290,Pooja Verma,Indore,Madhya Pradesh,consumer,2022-03-21
+1291,Ishaan Iyer,Lucknow,Uttar Pradesh,small business,2022-09-08
+1292,Ishaan Nair,Bengaluru,Karnataka,small business,2023-03-03
+1293,Rohan Singh,Kolkata,West Bengal,consumer,2022-09-27
+1294,Diya Gupta,Bengaluru,Karnataka,small business,2024-04-11
+1295,Meera Joshi,Ahmedabad,Gujarat,consumer,2023-12-25
+1296,Arjun Menon,Kolkata,West Bengal,consumer,2022-02-06
+1297,Zara Mehta,Mumbai,Maharashtra,consumer,2023-08-12
+1298,Zara Nair,Hyderabad,Telangana,consumer,2022-11-07
+1299,Neha Mehta,Delhi,Delhi,consumer,2022-01-29
+1300,Kavya Das,Kochi,Kerala,consumer,2023-03-02
+1301,Vivaan Reddy,Hyderabad,Telangana,consumer,2023-06-06
+1302,Vikram Singh,Kochi,Kerala,corporate,2022-03-26
+1303,Arjun Das,Jaipur,Rajasthan,consumer,2023-08-29
+1304,Aditya Singh,Bengaluru,Karnataka,small business,2022-02-06
+1305,Aarav Das,Lucknow,Uttar Pradesh,consumer,2022-11-10
+1306,Diya Iyer,Indore,Madhya Pradesh,consumer,2022-05-17
+1307,Aditya Patel,Delhi,Delhi,consumer,2023-01-11
+1308,Pooja Nair,Bengaluru,Karnataka,consumer,2022-12-25
+1309,Riya Menon,Mumbai,Maharashtra,consumer,2022-10-19
+1310,Kabir Sharma,Bengaluru,Karnataka,consumer,2022-01-12
+1311,Diya Mehta,Bengaluru,Karnataka,consumer,2023-02-15
+1312,Ishaan Kulkarni,Bengaluru,Karnataka,small business,2024-04-29
+1313,Kavya Kulkarni,Mumbai,Maharashtra,consumer,2023-06-19
+1314,Priya Joshi,Chennai,Tamil Nadu,consumer,2022-11-27
+1315,Diya Singh,Bengaluru,Karnataka,small business,2022-06-07
+1316,Kavya Das,Bengaluru,Karnataka,consumer,2023-09-11
+1317,Diya Reddy,Ahmedabad,Gujarat,consumer,2022-02-10
+1318,Pooja Bose,Chennai,Tamil Nadu,consumer,2022-12-04
+1319,Zara Singh,Mumbai,Maharashtra,consumer,2022-02-18
+1320,Aarav Mehta,Bengaluru,Karnataka,small business,2023-01-17
+1321,Vivaan Patel,Lucknow,Uttar Pradesh,consumer,2022-02-03
+1322,Rohan Patel,Delhi,Delhi,consumer,2023-01-14
+1323,Pooja Menon,Pune,Maharashtra,small business,2022-10-22
+1324,Siddharth Sharma,Mumbai,Maharashtra,consumer,2022-07-01
+1325,Meera Das,Chennai,Tamil Nadu,consumer,2023-02-02
+1326,Aditya Das,Pune,Maharashtra,consumer,2023-02-01
+1327,Aarav Patel,Delhi,Delhi,consumer,2022-10-21
+1328,Vikram Gupta,Ahmedabad,Gujarat,small business,2023-05-09
+1329,Ishaan Joshi,Lucknow,Uttar Pradesh,consumer,2023-01-09
+1330,Riya Iyer,Delhi,Delhi,consumer,2022-11-06
+1331,Vivaan Gupta,Pune,Maharashtra,consumer,2022-05-02
+1332,Rohan Patel,Delhi,Delhi,consumer,2022-10-26
+1333,Ananya Bose,Indore,Madhya Pradesh,consumer,2023-01-23
+1334,Kabir Verma,Mumbai,Maharashtra,consumer,2022-10-19
+1335,Saanvi Mehta,Ahmedabad,Gujarat,consumer,2022-03-05
+1336,Aditya Menon,Kochi,Kerala,consumer,2022-12-30
+1337,Meera Gupta,Delhi,Delhi,consumer,2024-01-27
+1338,Vivaan Sharma,Pune,Maharashtra,consumer,2023-01-04
+1339,Aarav Menon,Jaipur,Rajasthan,consumer,2022-10-23
+1340,Saanvi Kulkarni,Pune,Maharashtra,consumer,2023-01-06
+1341,Priya Khan,Kolkata,West Bengal,consumer,2022-08-30
+1342,Siddharth Mehta,Indore,Madhya Pradesh,small business,2022-03-06
+1343,Riya Patel,Delhi,Delhi,consumer,2023-03-25
+1344,Ananya Khan,Mumbai,Maharashtra,consumer,2022-10-12
+1345,Siddharth Singh,Chennai,Tamil Nadu,consumer,2022-12-09
+1346,Aditya Iyer,Ahmedabad,Gujarat,consumer,2023-02-10
+1347,Aditya Bose,Bengaluru,Karnataka,small business,2022-04-27
+1348,Vivaan Patel,Delhi,Delhi,small business,2023-08-08
+1349,Riya Das,Bengaluru,Karnataka,consumer,2023-03-29
+1350,Pooja Gupta,Kolkata,West Bengal,consumer,2022-08-02
+1351,Riya Das,Delhi,Delhi,consumer,2022-09-15
+1352,Siddharth Patel,Chennai,Tamil Nadu,consumer,2023-10-16
+1353,Saanvi Nair,Mumbai,Maharashtra,consumer,2022-11-03
+1354,Siddharth Khan,Kolkata,West Bengal,consumer,2022-04-21
+1355,Siddharth Iyer,Kolkata,West Bengal,consumer,2022-10-21
+1356,Ananya Verma,Pune,Maharashtra,consumer,2022-10-11
+1357,Siddharth Joshi,Delhi,Delhi,corporate,2022-03-15
+1358,Kavya Reddy,Delhi,Delhi,consumer,2023-12-08
+1359,Siddharth Iyer,Delhi,Delhi,corporate,2022-02-06
+1360,Neha Mehta,Delhi,Delhi,consumer,2022-12-19
+1361,Zara Mehta,Ahmedabad,Gujarat,consumer,2022-03-01
+1362,Vikram Sharma,Mumbai,Maharashtra,consumer,2022-05-17
+1363,Rahul Patel,Pune,Maharashtra,consumer,2023-01-28
+1364,Siddharth Das,Hyderabad,Telangana,consumer,2023-01-28
+1365,Ishaan Kulkarni,Pune,Maharashtra,consumer,2022-10-02
+1366,Zara Reddy,Lucknow,Uttar Pradesh,consumer,2023-09-03
+1367,Rahul Bose,Ahmedabad,Gujarat,corporate,2022-03-24
+1368,Vikram Gupta,Ahmedabad,Gujarat,consumer,2023-01-26
+1369,Siddharth Iyer,Hyderabad,Telangana,consumer,2022-07-30
+1370,Saanvi Sharma,Mumbai,Maharashtra,consumer,2022-12-10
+1371,Ananya Joshi,Indore,Madhya Pradesh,corporate,2022-04-25
+1372,Neha Menon,Mumbai,Maharashtra,consumer,2023-01-24
+1373,Neha Nair,Mumbai,Maharashtra,consumer,2022-12-16
+1374,Arjun Nair,Chennai,Tamil Nadu,consumer,2024-01-04
+1375,Kavya Mehta,Kochi,Kerala,corporate,2023-02-04
+1376,Rahul Nair,Delhi,Delhi,consumer,2023-05-23
+1377,Meera Khan,Ahmedabad,Gujarat,consumer,2022-06-08
+1378,Neha Kulkarni,Bengaluru,Karnataka,consumer,2022-05-31
+1379,Kavya Gupta,Mumbai,Maharashtra,consumer,2023-01-01
+1380,Aarav Sharma,Hyderabad,Telangana,consumer,2022-12-06
+1381,Kavya Nair,Indore,Madhya Pradesh,consumer,2022-11-25
+1382,Rohan Das,Kolkata,West Bengal,small business,2023-01-02
+1383,Arjun Singh,Hyderabad,Telangana,consumer,2022-11-11
+1384,Diya Mehta,Hyderabad,Telangana,consumer,2023-08-23
+1385,Meera Reddy,Mumbai,Maharashtra,consumer,2022-12-17
+1386,Ishaan Verma,Bengaluru,Karnataka,consumer,2023-12-06
+1387,Neha Bose,Pune,Maharashtra,small business,2022-04-30
+1388,Meera Das,Hyderabad,Telangana,consumer,2023-12-07
+1389,Saanvi Singh,Chennai,Tamil Nadu,consumer,2022-10-05
+1390,Arjun Gupta,Mumbai,Maharashtra,consumer,2023-10-29
+1391,Zara Menon,Bengaluru,Karnataka,consumer,2022-12-25
+1392,Pooja Kulkarni,Ahmedabad,Gujarat,consumer,2023-08-08
+1393,Aarav Gupta,Delhi,Delhi,consumer,2023-08-02
+1394,Siddharth Mehta,Hyderabad,Telangana,consumer,2023-10-02
+1395,Rahul Reddy,Delhi,Delhi,consumer,2022-02-24
+1396,Ananya Joshi,Mumbai,Maharashtra,consumer,2023-03-06
+1397,Vivaan Joshi,Mumbai,Maharashtra,consumer,2023-02-04
+1398,Kabir Sharma,Mumbai,Maharashtra,consumer,2022-11-20
+1399,Kabir Bose,Mumbai,Maharashtra,consumer,2022-12-19
+1400,Riya Mehta,Kolkata,West Bengal,consumer,2023-02-22
+1401,Meera Verma,Pune,Maharashtra,small business,2023-01-17
+1402,Vikram Bose,Lucknow,Uttar Pradesh,consumer,2023-05-26
+1403,Arjun Bose,Ahmedabad,Gujarat,consumer,2022-11-30
+1404,Kavya Reddy,Kolkata,West Bengal,consumer,2023-01-03
+1405,Kabir Gupta,Hyderabad,Telangana,consumer,2023-02-12
+1406,Diya Bose,Kochi,Kerala,small business,2022-03-13
+1407,Aditya Das,Chennai,Tamil Nadu,consumer,2023-11-18
+1408,Zara Menon,Delhi,Delhi,consumer,2023-02-23
+1409,Riya Nair,Kolkata,West Bengal,consumer,2023-02-12
+1410,Ananya Sharma,Mumbai,Maharashtra,corporate,2023-07-27
+1411,Arjun Patel,Delhi,Delhi,consumer,2023-05-05
+1412,Kabir Singh,Mumbai,Maharashtra,consumer,2023-02-24
+1413,Aarav Das,Indore,Madhya Pradesh,consumer,2023-04-12
+1414,Zara Menon,Delhi,Delhi,consumer,2023-07-29
+1415,Rohan Khan,Lucknow,Uttar Pradesh,small business,2022-11-18
+1416,Arjun Bose,Lucknow,Uttar Pradesh,consumer,2023-01-18
+1417,Meera Kulkarni,Chennai,Tamil Nadu,consumer,2022-01-01
+1418,Vivaan Das,Ahmedabad,Gujarat,consumer,2023-06-06
+1419,Pooja Kulkarni,Delhi,Delhi,consumer,2022-11-03
+1420,Riya Nair,Bengaluru,Karnataka,consumer,2023-02-14
+1421,Ishaan Mehta,Kochi,Kerala,consumer,2022-09-20
+1422,Zara Mehta,Indore,Madhya Pradesh,consumer,2023-02-08
+1423,Siddharth Kulkarni,Mumbai,Maharashtra,consumer,2023-04-06
+1424,Kavya Kulkarni,Jaipur,Rajasthan,consumer,2023-08-11
+1425,Vivaan Singh,Ahmedabad,Gujarat,small business,2022-08-17
+1426,Diya Patel,Bengaluru,Karnataka,small business,2023-01-24
+1427,Priya Joshi,Mumbai,Maharashtra,consumer,2022-05-18
+1428,Aditya Das,Bengaluru,Karnataka,consumer,2022-12-17
+1429,Neha Kulkarni,Hyderabad,Telangana,consumer,2022-09-28
+1430,Aditya Singh,Pune,Maharashtra,consumer,2022-12-20
+1431,Vivaan Verma,Chennai,Tamil Nadu,consumer,2022-01-29
+1432,Pooja Kulkarni,Kochi,Kerala,consumer,2022-03-23
+1433,Siddharth Mehta,Pune,Maharashtra,consumer,2022-10-01
+1434,Siddharth Bose,Kolkata,West Bengal,consumer,2023-02-16
+1435,Siddharth Iyer,Bengaluru,Karnataka,small business,2023-01-08
+1436,Diya Nair,Ahmedabad,Gujarat,small business,2023-07-03
+1437,Pooja Kulkarni,Hyderabad,Telangana,small business,2022-11-05
+1438,Vivaan Bose,Bengaluru,Karnataka,small business,2022-07-04
+1439,Saanvi Bose,Bengaluru,Karnataka,consumer,2023-01-31
+1440,Arjun Das,Mumbai,Maharashtra,small business,2023-05-15
+1441,Siddharth Singh,Ahmedabad,Gujarat,consumer,2024-01-31
+1442,Siddharth Gupta,Delhi,Delhi,consumer,2022-05-02
+1443,Priya Gupta,Indore,Madhya Pradesh,consumer,2024-01-11
+1444,Vivaan Iyer,Lucknow,Uttar Pradesh,consumer,2022-01-23
+1445,Kavya Kulkarni,Mumbai,Maharashtra,consumer,2022-11-17
+1446,Saanvi Khan,Indore,Madhya Pradesh,consumer,2022-11-25
+1447,Pooja Khan,Delhi,Delhi,small business,2023-02-06
+1448,Aditya Singh,Kolkata,West Bengal,consumer,2022-11-19
+1449,Siddharth Menon,Kochi,Kerala,consumer,2023-10-13
+1450,Kabir Iyer,Pune,Maharashtra,consumer,2022-12-22
+1451,Siddharth Khan,Delhi,Delhi,consumer,2023-03-01
+1452,Kavya Patel,Lucknow,Uttar Pradesh,small business,2023-01-03
+1453,Kavya Singh,Chennai,Tamil Nadu,small business,2022-07-05
+1454,Diya Bose,Bengaluru,Karnataka,consumer,2022-07-13
+1455,Zara Mehta,Chennai,Tamil Nadu,consumer,2022-04-10
+1456,Ishaan Kulkarni,Kolkata,West Bengal,small business,2023-03-10
+1457,Aditya Khan,Delhi,Delhi,small business,2022-01-05
+1458,Vikram Singh,Mumbai,Maharashtra,consumer,2023-04-18
+1459,Arjun Singh,Delhi,Delhi,consumer,2022-03-09
+1460,Rohan Mehta,Lucknow,Uttar Pradesh,consumer,2022-09-25
+1461,Kavya Reddy,Delhi,Delhi,consumer,2023-01-07
+1462,Zara Kulkarni,Delhi,Delhi,consumer,2023-01-21
+1463,Neha Menon,Bengaluru,Karnataka,small business,2022-02-18
+1464,Meera Singh,Chennai,Tamil Nadu,consumer,2022-11-07
+1465,Ishaan Sharma,Indore,Madhya Pradesh,consumer,2023-07-15
+1466,Meera Khan,Hyderabad,Telangana,consumer,2023-06-27
+1467,Kavya Kulkarni,Mumbai,Maharashtra,consumer,2022-04-14
+1468,Siddharth Menon,Lucknow,Uttar Pradesh,consumer,2023-03-25
+1469,Ananya Sharma,Hyderabad,Telangana,consumer,2023-03-11
+1470,Priya Das,Chennai,Tamil Nadu,consumer,2023-01-27
+1471,Neha Joshi,Mumbai,Maharashtra,consumer,2022-10-28
+1472,Aarav Kulkarni,Pune,Maharashtra,corporate,2022-06-21
+1473,Kabir Gupta,Hyderabad,Telangana,corporate,2022-05-17
+1474,Kavya Patel,Delhi,Delhi,consumer,2023-02-05
+1475,Aarav Joshi,Jaipur,Rajasthan,consumer,2023-02-20
+1476,Ananya Joshi,Pune,Maharashtra,small business,2023-01-14
+1477,Rahul Khan,Ahmedabad,Gujarat,consumer,2023-07-14
+1478,Siddharth Reddy,Kolkata,West Bengal,consumer,2022-10-28
+1479,Kavya Singh,Delhi,Delhi,small business,2022-03-29
+1480,Aditya Singh,Chennai,Tamil Nadu,consumer,2023-01-05
+1481,Ishaan Das,Kochi,Kerala,consumer,2022-09-23
+1482,Aarav Nair,Delhi,Delhi,consumer,2022-11-19
+1483,Rahul Mehta,Jaipur,Rajasthan,consumer,2022-01-20
+1484,Rahul Kulkarni,Hyderabad,Telangana,small business,2022-11-09
+1485,Meera Mehta,Pune,Maharashtra,corporate,2023-02-28
+1486,Priya Joshi,Bengaluru,Karnataka,consumer,2023-01-12
+1487,Pooja Verma,Pune,Maharashtra,consumer,2023-01-08
+1488,Ananya Nair,Chennai,Tamil Nadu,consumer,2023-01-10
+1489,Ishaan Menon,Hyderabad,Telangana,corporate,2022-09-13
+1490,Riya Verma,Jaipur,Rajasthan,corporate,2023-03-16
+1491,Kabir Gupta,Kolkata,West Bengal,consumer,2023-02-13
+1492,Siddharth Nair,Mumbai,Maharashtra,consumer,2023-01-16
+1493,Kavya Patel,Kolkata,West Bengal,consumer,2023-04-27
+1494,Saanvi Bose,Delhi,Delhi,consumer,2022-07-29
+1495,Vikram Nair,Delhi,Delhi,small business,2022-03-09
+1496,Meera Gupta,Kochi,Kerala,consumer,2022-12-25
+1497,Arjun Reddy,Kochi,Kerala,corporate,2022-02-28
+1498,Ananya Nair,Delhi,Delhi,consumer,2022-12-22
+1499,Riya Nair,Pune,Maharashtra,small business,2022-03-14
+1500,Rahul Nair,Bengaluru,Karnataka,consumer,2022-11-09
+1501,Vikram Joshi,Delhi,Delhi,small business,2023-03-05
+1502,Kavya Singh,Indore,Madhya Pradesh,consumer,2023-08-03
+1503,Neha Nair,Delhi,Delhi,consumer,2023-08-06
+1504,Zara Joshi,Lucknow,Uttar Pradesh,consumer,2022-10-04
+1505,Zara Gupta,Bengaluru,Karnataka,consumer,2023-01-16
+1506,Aditya Bose,Hyderabad,Telangana,consumer,2023-01-11
+1507,Pooja Kulkarni,Kochi,Kerala,consumer,2024-04-10
+1508,Neha Menon,Chennai,Tamil Nadu,corporate,2022-03-21
+1509,Saanvi Sharma,Kolkata,West Bengal,consumer,2022-12-02
+1510,Siddharth Verma,Jaipur,Rajasthan,consumer,2022-09-26
+1511,Aarav Patel,Jaipur,Rajasthan,consumer,2023-08-10
+1512,Siddharth Menon,Bengaluru,Karnataka,consumer,2023-02-07
+1513,Vivaan Bose,Kolkata,West Bengal,consumer,2023-01-13
+1514,Pooja Reddy,Pune,Maharashtra,consumer,2022-12-26
+1515,Vivaan Kulkarni,Mumbai,Maharashtra,small business,2024-01-16
+1516,Aarav Bose,Lucknow,Uttar Pradesh,consumer,2022-12-28
+1517,Siddharth Menon,Mumbai,Maharashtra,consumer,2022-02-27
+1518,Aarav Sharma,Mumbai,Maharashtra,consumer,2023-04-09
+1519,Diya Khan,Ahmedabad,Gujarat,consumer,2023-02-13
+1520,Pooja Menon,Pune,Maharashtra,consumer,2023-06-16
+1521,Arjun Menon,Mumbai,Maharashtra,consumer,2022-04-24
+1522,Aarav Singh,Delhi,Delhi,consumer,2023-05-12
+1523,Siddharth Khan,Kolkata,West Bengal,corporate,2023-04-24
+1524,Siddharth Reddy,Mumbai,Maharashtra,corporate,2023-04-30
+1525,Aarav Mehta,Lucknow,Uttar Pradesh,consumer,2022-12-24
+1526,Kavya Patel,Indore,Madhya Pradesh,small business,2022-07-03
+1527,Zara Reddy,Hyderabad,Telangana,consumer,2023-06-10
+1528,Ishaan Iyer,Kolkata,West Bengal,small business,2022-12-13
+1529,Saanvi Das,Pune,Maharashtra,consumer,2022-08-18
+1530,Diya Khan,Hyderabad,Telangana,consumer,2022-07-19
+1531,Rahul Verma,Indore,Madhya Pradesh,consumer,2022-12-17
+1532,Rohan Joshi,Kochi,Kerala,small business,2022-08-17
+1533,Vivaan Kulkarni,Delhi,Delhi,small business,2023-05-10
+1534,Pooja Singh,Kolkata,West Bengal,small business,2023-07-01
+1535,Ishaan Reddy,Pune,Maharashtra,consumer,2023-08-23
+1536,Diya Sharma,Hyderabad,Telangana,small business,2022-06-29
+1537,Riya Verma,Hyderabad,Telangana,consumer,2022-02-24
+1538,Rahul Verma,Pune,Maharashtra,consumer,2023-03-20
+1539,Rohan Singh,Delhi,Delhi,consumer,2022-10-12
+1540,Kavya Sharma,Lucknow,Uttar Pradesh,consumer,2022-10-30
+1541,Vikram Menon,Pune,Maharashtra,consumer,2022-09-18
+1542,Siddharth Sharma,Delhi,Delhi,consumer,2022-09-06
+1543,Aarav Iyer,Bengaluru,Karnataka,consumer,2024-02-18
+1544,Vikram Verma,Pune,Maharashtra,small business,2022-10-19
+1545,Siddharth Iyer,Bengaluru,Karnataka,consumer,2022-12-10
+1546,Priya Menon,Delhi,Delhi,consumer,2022-12-04
+1547,Vivaan Verma,Bengaluru,Karnataka,consumer,2022-01-20
+1548,Ishaan Sharma,Hyderabad,Telangana,consumer,2023-05-09
+1549,Vivaan Iyer,Lucknow,Uttar Pradesh,small business,2022-01-24
+1550,Arjun Bose,Delhi,Delhi,consumer,2022-05-13
+1551,Aarav Singh,Chennai,Tamil Nadu,consumer,2023-04-28
+1552,Neha Singh,Mumbai,Maharashtra,corporate,2022-10-17
+1553,Siddharth Bose,Jaipur,Rajasthan,consumer,2023-03-17
+1554,Vivaan Iyer,Bengaluru,Karnataka,consumer,2022-04-14
+1555,Aditya Bose,Indore,Madhya Pradesh,consumer,2023-05-19
+1556,Riya Sharma,Ahmedabad,Gujarat,consumer,2022-10-05
+1557,Pooja Bose,Ahmedabad,Gujarat,consumer,2023-05-25
+1558,Aditya Gupta,Kolkata,West Bengal,corporate,2022-05-01
+1559,Neha Gupta,Mumbai,Maharashtra,consumer,2022-06-29
+1560,Vivaan Nair,Jaipur,Rajasthan,consumer,2022-12-09
+1561,Rahul Patel,Bengaluru,Karnataka,consumer,2023-01-04
+1562,Vikram Singh,Kolkata,West Bengal,consumer,2022-11-29
+1563,Zara Bose,Ahmedabad,Gujarat,consumer,2023-01-14
+1564,Ananya Singh,Mumbai,Maharashtra,consumer,2022-06-15
+1565,Rahul Khan,Kochi,Kerala,consumer,2022-02-07
+1566,Kabir Patel,Mumbai,Maharashtra,consumer,2023-03-12
+1567,Neha Verma,Jaipur,Rajasthan,consumer,2023-02-28
+1568,Kabir Patel,Chennai,Tamil Nadu,small business,2022-12-05
+1569,Kabir Bose,Bengaluru,Karnataka,consumer,2023-02-15
+1570,Neha Bose,Ahmedabad,Gujarat,corporate,2022-12-12
+1571,Aarav Mehta,Hyderabad,Telangana,consumer,2022-03-26
+1572,Neha Gupta,Jaipur,Rajasthan,consumer,2022-10-30
+1573,Siddharth Patel,Hyderabad,Telangana,consumer,2022-11-15
+1574,Priya Kulkarni,Hyderabad,Telangana,consumer,2023-01-12
+1575,Rohan Sharma,Bengaluru,Karnataka,small business,2023-01-16
+1576,Meera Patel,Kolkata,West Bengal,consumer,2022-10-03
+1577,Ishaan Gupta,Hyderabad,Telangana,consumer,2022-08-29
+1578,Rohan Khan,Bengaluru,Karnataka,consumer,2022-12-17
+1579,Pooja Reddy,Ahmedabad,Gujarat,corporate,2022-06-22
+1580,Zara Sharma,Bengaluru,Karnataka,consumer,2022-03-23
+1581,Kabir Kulkarni,Jaipur,Rajasthan,consumer,2022-10-05
+1582,Meera Singh,Kolkata,West Bengal,consumer,2023-03-20
+1583,Siddharth Khan,Kochi,Kerala,consumer,2022-06-20
+1584,Aditya Verma,Lucknow,Uttar Pradesh,consumer,2023-05-09
+1585,Meera Gupta,Indore,Madhya Pradesh,consumer,2023-02-11
+1586,Pooja Das,Delhi,Delhi,small business,2023-02-07
+1587,Pooja Joshi,Ahmedabad,Gujarat,consumer,2023-01-23
+1588,Siddharth Patel,Indore,Madhya Pradesh,consumer,2023-03-04
+1589,Siddharth Nair,Jaipur,Rajasthan,consumer,2023-03-18
+1590,Rohan Menon,Pune,Maharashtra,small business,2023-04-25
+1591,Ishaan Iyer,Chennai,Tamil Nadu,consumer,2022-08-11
+1592,Kavya Mehta,Delhi,Delhi,consumer,2022-12-28
+1593,Saanvi Joshi,Chennai,Tamil Nadu,consumer,2022-03-14
+1594,Vikram Verma,Jaipur,Rajasthan,consumer,2022-11-05
+1595,Vivaan Iyer,Jaipur,Rajasthan,consumer,2023-10-17
+1596,Vivaan Singh,Pune,Maharashtra,consumer,2022-09-08
+1597,Pooja Nair,Hyderabad,Telangana,consumer,2022-08-14
+1598,Rahul Singh,Bengaluru,Karnataka,consumer,2022-12-03
+1599,Arjun Das,Delhi,Delhi,consumer,2023-02-23
+1600,Rahul Khan,Hyderabad,Telangana,small business,2023-01-26

@@ -1,0 +1,236 @@
+customer_id,name,city,segment,signup_date,phone,annual_spend
+1304,ADITYA SINGH,Bengaluru ,small business,06/02/2022,08985727257,25500
+1325,Meera Das,Chennai,consumer,02 Feb 2023,91-8040870224,8580
+1267,Rahul Verma,Lucknow,small business,23 Dec 2022,8817217495,19310
+1363,Rahul Patel,Pune,consumer,28/01/2023,91-8508817271,22190
+1503,Neha Nair,delhi,consumer,20230806,9497325873,31630
+1137,Vivaan Verma,Madras,consumer,16 May 2022,9997931212,8250
+1353,Saanvi Nair,Bombay,consumer,20221103,8986790637,64120
+1117,Arjun Bose,Hyderabad,small business,unknown,09824576442,18900
+1526,Kavya Patel,Indore,small business,03/07/2022,9431661137,5240
+1457,ADITYA KHAN,Delhi NCR,small business,05/01/2022,91-9110079066,29100
+1131,Kabir Khan,Bombay,small business,20230321,+91 8734531440,11050
+1462,Zara Kulkarni,New Delhi,consumer,20230121,91-9752288528,4540
+1514,Pooja Reddy,Pune,consumer,20221226,91-7906423330,19460
+1471,Neha Joshi,MUMBAI,consumer,28/10/2022,91-7123923436,57880
+1292,Ishaan Nair,Bangalore,small business,20230303,08064918831,3250
+1446,Saanvi Khan,Indore,consumer,25/11/2022,+91 9394969752,5350
+1466,Meera Khan,Hyderabad,consumer,27 Jun 2023,8728837115,27210
+1489,Ishaan Menon,Hyderabad,corporate,2022-09-13,91-9866199147,12780
+1228,  Siddharth Khan ,Hyderabad,consumer,03/08/2023,+91 9298803661,7250
+1398,  Kabir Sharma ,MUMBAI,consumer,20 Nov 2022,08943761941,36340
+1376,  Rahul Nair ,Delhi,consumer,2023-05-23,91-8922264155,6070
+1178,Kabir Khan,bengaluru,consumer,15/03/2023,8419593545,24980
+1437,  Pooja Kulkarni ,Hyderabad,small business,05 Nov 2022,9820412249,7220
+1104,POOJA VERMA,New Delhi,corporate,01 Apr 2023,91-8403583812,13420
+1189,Saanvi Iyer,MUMBAI,consumer,20230722,09451457708,11230
+1016,  Vivaan Singh ,Bengaluru,small business,2023-02-14,8173723260,32390
+1245,Priya Sharma,Pune,consumer,2022-01-31,+91 7081117399,7400
+1055,Kavya Menon,Delhi,consumer,20220720,07195798468,10540
+1195,Arjun Sharma,Jaipur,consumer,07 Jan 2023,8630811883,3400
+1347,Aditya Bose,Bengaluru,small business,27 Apr 2022,91-8694099128,25620
+1455,Zara Mehta,chennai,consumer,10 Apr 2022,07991454251,45760
+1598,RAHUL SINGH,Bengaluru,consumer,03/12/2022,+91 9926316453,12290
+1011,Rohan Joshi,Hyderabad,consumer,2022-11-29,07977536804,17440
+1350,  Pooja Gupta ,Kolkata,consumer,2022-08-02,08595973911,7880
+1335,  Saanvi Mehta ,Ahmedabad,consumer,05 Mar 2022,07301190883,not provided
+1052,Ananya Khan,Delhi,small business,18 Jan 2022,+91 7310541777,20080
+1058,DIYA BOSE,Bengaluru,consumer,2022-06-28,8562572800,32740
+1358,Kavya Reddy,Delhi,consumer,20231208,+91 7300863041,not provided
+1252,Meera Nair,mumbai,small business,2024-01-01,91-7376459762,6110
+1082,  Ishaan Reddy ,Bengaluru,consumer,08 May 2023,91-8459581375,29780
+1536,DIYA SHARMA,Hyderabad,small business,2022-06-29,91-7509933244,30000
+1160,SIDDHARTH KULKARNI,Jaipur,small business,2023-02-27,08928177442,20100
+1015,Pooja Joshi,MUMBAI,consumer,11/06/2022,7263755033,not provided
+1487,Pooja Verma,Pune,consumer,08/01/2023,9964903070,not provided
+1084,Pooja Patel,Chennai,consumer,23 May 2022,91-7078376278,5690
+1113,Priya Gupta,Ahmedabad,consumer,20240127,09031316848,10100
+1112,  Ananya Verma ,Bengaluru ,consumer,2022-03-12,91-8540788338,-1
+1204,Saanvi Verma,chennai,consumer,21 Oct 2022,+91 9439147537,5220
+1132,Arjun Sharma,Hyderabad,consumer,10 Jul 2022,7135851990,12600
+1416,Arjun Bose,Lucknow,consumer,20230118,+91 8662664967,3150
+1059,SIDDHARTH KULKARNI,Pune,consumer,05/11/2022,91-8817441628,9999999
+1337,  Meera Gupta ,Delhi,consumer,27 Jan 2024,+91 9864514512,43350
+1331,Vivaan Gupta,Pune,consumer,unknown,+91 9176122135,10510
+1233,Siddharth Iyer,Delhi NCR,consumer,06 Feb 2023,7416950112,5270
+1451,Siddharth Khan,Delhi,consumer,unknown,08073241165,34280
+1458,Vikram Singh,Mumbai,consumer,18/04/2023,07695494447,17460
+1574,  Priya Kulkarni ,Hyderabad,consumer,2023-01-12,+91 7150036098,5690
+1112,  Ananya Verma ,Bengaluru ,consumer,2022-03-12,91-8540788338,-1
+1294,  Diya Gupta ,Bengaluru,small business,11/04/2024,91-7416640195,12750
+1109,Saanvi Das,New Delhi,consumer,06 Feb 2023,91-8886912774,53840
+1543,Aarav Iyer,Bengaluru,,18/02/2024,91-7874622274,1790
+1289,Saanvi Singh,Delhi,consumer,2022-12-20,07928672466,19640
+1176,SIDDHARTH PATEL,Hyderabad,consumer,28/05/2023,+91 8189555694,12130
+1322,  Rohan Patel ,Delhi,consumer,14 Jan 2023,+91 8477089475,9999999
+1145,Priya Iyer,Kochi,,23 Aug 2023,91-7427900354,39740
+1510,Siddharth Verma,Jaipur,consumer,26/09/2022,08447504316,14340
+1181,Siddharth Singh,Kolkata,consumer,19 Nov 2022,+91 9753749356,9420
+1050,Vikram Kulkarni,Mumbai,small business,27/04/2022,9871818235,35740
+1049,Ishaan Iyer,Pune,small business,20220904,09079535511,8510
+1271,Zara Kulkarni,Hyderabad,consumer,14/10/2022,91-7949237284,9999999
+1356,ANANYA VERMA,Pune,consumer,11 Oct 2022,91-7571753510,19080
+1410,  Ananya Sharma ,Bombay,corporate,27/07/2023,09326652753,12890
+1385,Meera Reddy,Bombay,consumer,17 Dec 2022,91-8581152551,8700
+1480,ADITYA SINGH,Madras,consumer,2023-01-05,9264008883,14960
+1547,Vivaan Verma,Bengaluru ,consumer,20 Jan 2022,+91 9246418970,7450
+1589,  Siddharth Nair ,Jaipur,consumer,20230318,+91 7077053520,35000
+1536,DIYA SHARMA,Hyderabad,small business,2022-06-29,91-7509933244,30000
+1330,Riya Iyer,Delhi,consumer,06 Nov 2022,91-7170780559,11210
+1431,  Vivaan Verma ,Chennai,consumer,29/01/2022,91-7344395074,8630
+1555,Aditya Bose,Indore,consumer,19 May 2023,07859495671,7870
+1448,  Aditya Singh ,Kolkata,consumer,19/11/2022,91-8123984068,5000
+1425,  Vivaan Singh ,Ahmedabad,,2022-08-17,+91 8788078405,10550
+1518,Aarav Sharma,mumbai,consumer,20230409,8017825011,15110
+1169,  Kabir Joshi ,Calcutta,consumer,08 May 2023,08153761115,46040
+1530,Diya Khan,Hyderabad,,2022-07-19,+91 7456288823,56040
+1469,Ananya Sharma,Hyderabad,consumer,20230311,8984427443,15210
+1044,Siddharth Gupta,Chennai,consumer,20230201,07717509052,-1
+1215,ISHAAN BOSE,Hyderabad,consumer,28/01/2023,07215360463,21620
+1528,ISHAAN IYER,Kolkata,small business,20221213,8208943384,18230
+1537,  Riya Verma ,Hyderabad,consumer,20220224,9975595891,44450
+1437,  Pooja Kulkarni ,Hyderabad,small business,05 Nov 2022,9820412249,7220
+1570,Neha Bose,Ahmedabad,corporate,12 Dec 2022,07320880387,-1
+1294,  Diya Gupta ,Bengaluru,small business,11/04/2024,91-7416640195,12750
+1440,ARJUN DAS,mumbai,small business,15/05/2023,07934427049,7210
+1038,DIYA KHAN,Indore,consumer,20230321,07615137591,2910
+1193,Aarav Singh,Ahmedabad,small business,02 Apr 2023,7756093614,8160
+1576,Meera Patel,Kolkata,consumer,03/10/2022,91-9435990738,25100
+1313,Kavya Kulkarni,Mumbai,consumer,19/06/2023,+91 9531150353,14660
+1216,Riya Kulkarni,Hyderabad,small business,20221224,91-9777445644,7460
+1470,Priya Das,Chennai,,20230127,+91 8990326597,16540
+1439,SAANVI BOSE,Bengaluru,consumer,31 Jan 2023,91-7551025931,17350
+1127,SAANVI MENON,Chennai,consumer,2022-04-29,91-8608605745,17840
+1388,Meera Das,Hyderabad,consumer,07 Dec 2023,91-8570878855,3150
+1135,Meera Verma,Delhi,consumer,28 Dec 2023,07045791756,15160
+1108,Arjun Joshi,Kochi,small business,11 Sep 2022,9822394221,14040
+1549,VIVAAN IYER,Lucknow,small business,24/01/2022,91-9805257885,24110
+1171,Riya Iyer,Chennai,consumer,02 Jan 2023,91-7648210838,29560
+1244,Ishaan Nair,Delhi,,20230516,08141097693,12520
+1194,POOJA MENON,Indore,consumer,2022-01-01,07653908220,not provided
+1519,Diya Khan,Ahmedabad,consumer,13 Feb 2023,07937177113,30770
+1143,Kabir Nair,Pune,consumer,04/07/2023,8679866072,68060
+1207,Zara Menon,Lucknow,consumer,20220530,+91 7914761723,8770
+1351,  Riya Das ,Delhi,consumer,2022-09-15,+91 7181737512,2990
+1088,ROHAN GUPTA,kolkata,consumer,17 Dec 2022,91-8872365898,25280
+1494,SAANVI BOSE,Delhi,consumer,29/07/2022,+91 7566845269,9890
+1125,Rohan Menon,Pune,corporate,2022-08-12,07102098700,23920
+1026,Kavya Joshi,Delhi,corporate,20230430,+91 8310134673,32790
+1375,Kavya Mehta,Kochi,corporate,04/02/2023,91-9973835221,27150
+1502,Kavya Singh,Indore,consumer,03 Aug 2023,07415454612,not provided
+1374,Arjun Nair,Chennai,consumer,20240104,8315884068,10140
+1041,ARJUN VERMA,Delhi,corporate,2022-12-02,08638367195,27090
+1170,VIVAAN KULKARNI,Hyderabad,consumer,2023-06-14,07018117421,4330
+1236,Diya Singh,Mumbai,small business,13 Feb 2023,91-7033143551,20980
+1068,POOJA DAS,Hyderabad,consumer,20240122,8396006068,7840
+1103,Saanvi Singh,Pune,corporate,20220419,7373170465,23310
+1092,PRIYA BOSE,Mumbai,consumer,19/04/2023,+91 7328060449,14290
+1128,NEHA PATEL,Pune,consumer,19 Jan 2024,91-9441155733,31770
+1031,ADITYA KULKARNI,Bengaluru,consumer,20230501,91-7703853348,12030
+1323,Pooja Menon,Pune,small business,22/10/2022,07130662251,19400
+1478,Siddharth Reddy,Kolkata,consumer,28 Oct 2022,8529280571,15760
+1327,Aarav Patel,Delhi NCR,consumer,2022-10-21,91-9059128206,16070
+1587,  Pooja Joshi ,Ahmedabad,consumer,20230123,91-8584257293,48640
+1590,ROHAN MENON,Pune,small business,20230425,+91 9001940200,25480
+1495,Vikram Nair,Delhi,small business,09 Mar 2022,09653942545,9960
+1319,ZARA SINGH,Mumbai,consumer,18 Feb 2022,91-7949781074,4210
+1514,Pooja Reddy,Pune,consumer,20221226,91-7906423330,19460
+1047,Diya Iyer,Delhi,small business,05 Feb 2023,07975754497,270
+1133,  Diya Iyer ,MUMBAI,consumer,2022-06-27,+91 9086456246,9730
+1430,  Aditya Singh ,Pune,consumer,20221220,+91 8223690268,10730
+1517,Siddharth Menon,Mumbai,consumer,20220227,07356282339,37500
+1397,Vivaan Joshi,mumbai,consumer,20230204,+91 8567214610,27940
+1318,Pooja Bose,chennai,consumer,04/12/2022,+91 7910793628,not provided
+1137,Vivaan Verma,Madras,consumer,16 May 2022,9997931212,8250
+1561,RAHUL PATEL,Bengaluru,consumer,2023-01-04,91-7361720623,34310
+1600,Rahul Khan,Hyderabad,small business,20230126,09494924598,1530
+1102,Aditya Das,Bengaluru,consumer,20230406,08913759273,9030
+1067,Riya Gupta,Chennai,consumer,02/12/2022,91-7155673340,5050
+1438,VIVAAN BOSE,Bengaluru,small business,20220704,91-9602661757,12570
+1307,ADITYA PATEL,Delhi NCR,consumer,20230111,07802849732,6190
+1242,Ananya Bose,Kochi,corporate,20220115,+91 7427989242,37110
+1534,Pooja Singh,Calcutta,small business,01/07/2023,+91 8996656544,42740
+1329,Ishaan Joshi,Lucknow,consumer,unknown,8621956242,10550
+1370,Saanvi Sharma,Bombay,consumer,2022-12-10,07085068779,8900
+1202,Ananya Kulkarni,Indore,small business,20220727,91-8204922126,40220
+1019,KABIR MENON,Hyderabad,consumer,09/03/2023,91-7724562171,37110
+1553,SIDDHARTH BOSE,Jaipur,consumer,20230317,7845035692,6420
+1187,PRIYA VERMA,Chennai,small business,29 May 2023,09024904297,10590
+1521,Arjun Menon,Mumbai,consumer,24/04/2022,9734061018,12300
+1511,Aarav Patel,Jaipur,consumer,20230810,91-8561908500,16590
+1231,Meera Menon,Pune,consumer,17/01/2023,91-8451852283,6110
+1457,ADITYA KHAN,Delhi NCR,small business,05/01/2022,91-9110079066,29100
+1417,Meera Kulkarni,chennai,consumer,01/01/2022,+91 8942077275,10360
+1255,Rahul Iyer,Jaipur,consumer,20220804,91-7307168788,1360
+1080,Zara Patel,Pune,small business,04 Aug 2023,8312987443,22700
+1332,  Rohan Patel ,delhi,consumer,2022-10-26,8490728709,5980
+1305,Aarav Das,Lucknow,consumer,20221110,7994096264,27550
+1594,VIKRAM VERMA,Jaipur,consumer,2022-11-05,+91 9717663885,not provided
+1156,Rahul Das,Jaipur,consumer,20230207,+91 9534207757,12200
+1346,Aditya Iyer,Ahmedabad,consumer,20230210,91-7097635886,4020
+1334,Kabir Verma,Bombay,consumer,19 Oct 2022,7752888521,38000
+1525,  Aarav Mehta ,Lucknow,consumer,24/12/2022,08412212944,16260
+1211,Rahul Iyer,Chennai,consumer,2023-01-03,+91 7507073769,27160
+1138,Ishaan Sharma,Kochi,consumer,unknown,8242656602,5860
+1062,Neha Das,Bengaluru,corporate,2023-06-12,91-8934621874,13100
+1473,  Kabir Gupta ,Hyderabad,corporate,2022-05-17,8365301410,25950
+1297,  Zara Mehta ,Bombay,consumer,2023-08-12,91-9239565450,14310
+1167,Arjun Iyer,Mumbai,consumer,16 Oct 2022,08888545003,45790
+1343,Riya Patel,New Delhi,consumer,25/03/2023,8643894080,15650
+1262,Saanvi Menon,Kolkata,corporate,20230102,91-9518964364,19940
+1248,Rahul Patel,Jaipur,small business,20230826,91-9449992109,10290
+1054,Arjun Bose,Delhi,consumer,15/02/2023,9303833481,1790
+1408,Zara Menon,New Delhi,consumer,2023-02-23,91-8103297328,25320
+1162,  Saanvi Kulkarni ,Lucknow,consumer,16 Jan 2023,07686592997,6450
+1029,AARAV JOSHI,delhi,small business,20 Sep 2022,9316251982,10360
+1252,Meera Nair,mumbai,small business,2024-01-01,91-7376459762,6110
+1238,Siddharth Verma,kolkata,,2022-11-04,+91 7822647270,24250
+1584,  Aditya Verma ,Lucknow,consumer,2023-05-09,91-9119357176,10970
+1580,  Zara Sharma ,Bangalore,consumer,2022-03-23,91-9649044915,22260
+1050,Vikram Kulkarni,Mumbai,small business,27/04/2022,9871818235,35740
+1572,Neha Gupta,Jaipur,consumer,30/10/2022,+91 9904069920,18450
+1113,Priya Gupta,Ahmedabad,consumer,20240127,09031316848,10100
+1098,  Vivaan Bose ,Madras,consumer,15 Sep 2023,7997431457,14350
+1271,Zara Kulkarni,Hyderabad,consumer,14/10/2022,91-7949237284,9999999
+1207,Zara Menon,Lucknow,consumer,20220530,+91 7914761723,8770
+1028,Kabir Gupta,New Delhi,consumer,unknown,+91 7125116697,15690
+1124,Neha Nair,Bombay,consumer,23 Aug 2022,7926915268,not provided
+1154,Ishaan Khan,chennai,consumer,2023-02-05,07305144453,22220
+1122,Ishaan Singh,Hyderabad,consumer,14/04/2023,91-8490162558,900
+1198,Siddharth Iyer,Indore,small business,20230710,91-9525666479,3200
+1081,ROHAN MEHTA,Jaipur,,29 Jul 2023,09663959168,3140
+1186,Pooja Kulkarni,Kolkata,consumer,20220202,+91 9982223089,17540
+1311,Diya Mehta,Bengaluru ,consumer,15/02/2023,+91 8521351822,29570
+1404,KAVYA REDDY,kolkata,consumer,03 Jan 2023,08702133763,9410
+1130,Arjun Nair,Bengaluru,,2022-11-13,7441259198,37620
+1372,Neha Menon,mumbai,consumer,2023-01-24,+91 9801673822,15260
+1339,Aarav Menon,Jaipur,consumer,23 Oct 2022,7168751184,25590
+1175,  Rahul Bose ,Lucknow,corporate,07/01/2022,+91 9694983583,32660
+1219,Aditya Reddy,Ahmedabad,consumer,20220417,09793078932,5370
+1119,Kavya Das,Chennai,consumer,2022-11-17,+91 7139935283,9999999
+1383,Arjun Singh,Hyderabad,consumer,2022-11-11,91-7140807254,38040
+1579,Pooja Reddy,Ahmedabad,corporate,22 Jun 2022,+91 8487841488,29880
+1341,Priya Khan,Kolkata,consumer,30 Aug 2022,+91 8685289352,19460
+1210,Arjun Kulkarni,Jaipur,consumer,28 Apr 2024,09504329827,23570
+1400,Riya Mehta,Calcutta,consumer,22 Feb 2023,+91 7335030612,31880
+1447,Pooja Khan,Delhi,small business,20230206,91-9478463967,13720
+1426,DIYA PATEL,Bangalore,small business,24 Jan 2023,91-7842759208,40350
+1212,Meera Patel,Jaipur,consumer,31/03/2023,+91 9731545940,3760
+1486,  PRIYA JOSHI ,Bengaluru,,20230112,91-9204330199,31020
+1483,RAHUL MEHTA,Jaipur,,2022-01-20,91-7461829213,19450
+1230,Zara Patel,Jaipur,small business,22/02/2022,91-7241503291,-1
+1019,KABIR MENON,Hyderabad,consumer,09/03/2023,91-7724562171,37110
+1017,VIKRAM SINGH,Indore,consumer,unknown,9666665348,23110
+1186,Pooja Kulkarni,Kolkata,consumer,20220202,+91 9982223089,17540
+1074,Vikram Singh,Bangalore,corporate,2022-11-25,91-7389769488,10980
+1371,  Ananya Joshi ,Indore,corporate,25/04/2022,+91 9664424752,28340
+1405,Kabir Gupta,Hyderabad,consumer,unknown,08377370337,-1
+1046,Arjun Singh,Jaipur,consumer,20/12/2022,07272226272,12100
+1320,AARAV MEHTA,bengaluru,small business,2023-01-17,+91 9199723954,not provided
+1295,Meera Joshi,Ahmedabad,consumer,25 Dec 2023,+91 8178471494,22480
+1459,  Arjun Singh ,Delhi,consumer,20220309,7111031504,16290
+1556,Riya Sharma,Ahmedabad,consumer,2022-10-05,+91 7046369650,20660
+1285,Ishaan Kulkarni,Hyderabad,,28 Sep 2022,+91 8432480252,21820
+1041,ARJUN VERMA,Delhi,corporate,2022-12-02,08638367195,27090
+1499,  Riya Nair ,Pune,small business,14/03/2022,91-9043393627,4280
+1158,ADITYA JOSHI,Madras,consumer,20230323,07205898855,21950

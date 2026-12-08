@@ -1,0 +1,51 @@
+product_id,product_name,category,unit_price,unit_cost
+P001,Wireless earbuds,Electronics,2499.0,1522.47
+P002,Power bank 20000mAh,Electronics,1799.0,833.0
+P003,Bluetooth speaker,Electronics,3299.0,1868.83
+P004,Smart watch,Electronics,4999.0,2824.2
+P005,USB-C cable,Electronics,399.0,294.86
+P006,Laptop stand,Electronics,1499.0,928.58
+P007,Webcam 1080p,Electronics,2799.0,1665.43
+P008,Mechanical keyboard,Electronics,5499.0,3350.74
+P009,Wireless mouse,Electronics,899.0,458.49
+P010,Phone case,Electronics,499.0,227.9
+P011,Steel water bottle,Home & Kitchen,649.0,433.73
+P012,Non-stick pan,Home & Kitchen,1299.0,746.55
+P013,Pressure cooker 5L,Home & Kitchen,2399.0,1275.52
+P014,Mixer grinder,Home & Kitchen,3499.0,2183.06
+P015,Cotton bedsheet,Home & Kitchen,1199.0,841.67
+P016,Table lamp,Home & Kitchen,999.0,628.64
+P017,Storage containers set,Home & Kitchen,799.0,592.51
+P018,Electric kettle,Home & Kitchen,1399.0,846.87
+P019,Dinner set,Home & Kitchen,2899.0,1425.62
+P020,Cushion covers,Home & Kitchen,549.0,305.84
+P021,Python for Data Analysis,Books,1599.0,979.74
+P022,The Pragmatic Programmer,Books,1299.0,799.86
+P023,Atomic Habits,Books,499.0,256.02
+P024,Sapiens,Books,599.0,354.59
+P025,Clean Code,Books,1199.0,615.38
+P026,Deep Work,Books,449.0,320.49
+P027,"Thinking, Fast and Slow",Books,699.0,512.55
+P028,The Alchemist,Books,299.0,201.58
+P029,Wings of Fire,Books,349.0,245.15
+P030,Ikigai,Books,399.0,250.77
+P031,Cotton kurta,Fashion,1299.0,716.38
+P032,Denim jeans,Fashion,1799.0,873.32
+P033,Running shoes,Fashion,3499.0,2353.01
+P034,Leather wallet,Fashion,899.0,436.21
+P035,Sunglasses,Fashion,1199.0,682.43
+P036,Backpack,Fashion,1599.0,966.88
+P037,Saree,Fashion,2499.0,1667.88
+P038,Hoodie,Fashion,1499.0,1105.52
+P039,Sneakers,Fashion,2999.0,1681.97
+P040,Cap,Fashion,399.0,182.27
+P041,Basmati rice 5kg,Grocery,749.0,403.49
+P042,Green tea 100 bags,Grocery,399.0,197.81
+P043,Almonds 500g,Grocery,549.0,328.52
+P044,Olive oil 1L,Grocery,899.0,538.53
+P045,Coffee beans 250g,Grocery,649.0,299.99
+P046,Honey 500g,Grocery,349.0,261.47
+P047,Masala chai mix,Grocery,249.0,184.0
+P048,Dark chocolate,Grocery,199.0,138.9
+P049,Muesli 1kg,Grocery,449.0,333.84
+P050,Ghee 1L,Grocery,699.0,504.61

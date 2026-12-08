@@ -1,0 +1,4794 @@
+{
+ "page": 1,
+ "count": 150,
+ "results": [
+  {
+   "order_id": 50001,
+   "placed_at": "2023-01-01T11:44:39",
+   "status": "delivered",
+   "customer": {
+    "id": 1074,
+    "name": "Vikram Singh",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P037",
+     "qty": 3,
+     "price": 2499.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P033",
+     "qty": 1,
+     "price": 3499.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P026",
+     "qty": 2,
+     "price": 449.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50002,
+   "placed_at": "2023-01-01T18:51:42",
+   "status": "delivered",
+   "customer": {
+    "id": 1432,
+    "name": "Pooja Kulkarni",
+    "address": {
+     "city": "Kochi",
+     "state": "Kerala"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P043",
+     "qty": 1,
+     "price": 549.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50003,
+   "placed_at": "2023-01-01T19:04:57",
+   "status": "delivered",
+   "customer": {
+    "id": 1446,
+    "name": "Saanvi Khan",
+    "address": {
+     "city": "Indore",
+     "state": "Madhya Pradesh"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P006",
+     "qty": 2,
+     "price": 1499.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50004,
+   "placed_at": "2023-01-02T12:41:25",
+   "status": "delivered",
+   "customer": {
+    "id": 1278,
+    "name": "Priya Mehta",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P031",
+     "qty": 2,
+     "price": 1299.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50005,
+   "placed_at": "2023-01-02T16:48:49",
+   "status": "delivered",
+   "customer": {
+    "id": 1204,
+    "name": "Saanvi Verma",
+    "address": {
+     "city": "Chennai",
+     "state": "Tamil Nadu"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P019",
+     "qty": 1,
+     "price": 2899.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P043",
+     "qty": 3,
+     "price": 549.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P021",
+     "qty": 3,
+     "price": 1599.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P009",
+     "qty": 5,
+     "price": 899.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50006,
+   "placed_at": "2023-01-02T22:42:42",
+   "status": "delivered",
+   "customer": {
+    "id": 1433,
+    "name": "Siddharth Mehta",
+    "address": {
+     "city": "Pune",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P033",
+     "qty": 1,
+     "price": 3499.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50007,
+   "placed_at": "2023-01-03T21:09:35",
+   "status": "delivered",
+   "customer": {
+    "id": 1498,
+    "name": "Ananya Nair",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P028",
+     "qty": 1,
+     "price": 299.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50008,
+   "placed_at": "2023-01-03T21:31:36",
+   "status": "delivered",
+   "customer": {
+    "id": 1545,
+    "name": "Siddharth Iyer",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P043",
+     "qty": 1,
+     "price": 549.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P036",
+     "qty": 1,
+     "price": 1599.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50009,
+   "placed_at": "2023-01-04T12:15:56",
+   "status": "delivered",
+   "customer": {
+    "id": 1108,
+    "name": "Arjun Joshi",
+    "address": {
+     "city": "Kochi",
+     "state": "Kerala"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P048",
+     "qty": 1,
+     "price": 199.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P043",
+     "qty": 1,
+     "price": 549.0,
+     "discount_pct": 5
+    }
+   ]
+  },
+  {
+   "order_id": 50010,
+   "placed_at": "2023-01-04T19:56:41",
+   "status": "delivered",
+   "customer": {
+    "id": 1267,
+    "name": "Rahul Verma",
+    "address": {
+     "city": "Lucknow",
+     "state": "Uttar Pradesh"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P040",
+     "qty": 1,
+     "price": 399.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50011,
+   "placed_at": "2023-01-05T08:20:10",
+   "status": "delivered",
+   "customer": {
+    "id": 1560,
+    "name": "Vivaan Nair",
+    "address": {
+     "city": "Jaipur",
+     "state": "Rajasthan"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P046",
+     "qty": 1,
+     "price": 349.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P005",
+     "qty": 1,
+     "price": 399.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50012,
+   "placed_at": "2023-01-05T12:26:37",
+   "status": "delivered",
+   "customer": {
+    "id": 1171,
+    "name": "Riya Iyer",
+    "address": {
+     "city": "Chennai",
+     "state": "Tamil Nadu"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P036",
+     "qty": 1,
+     "price": 1599.0,
+     "discount_pct": 20
+    }
+   ]
+  },
+  {
+   "order_id": 50013,
+   "placed_at": "2023-01-05T19:40:11",
+   "status": "delivered",
+   "customer": {
+    "id": 1219,
+    "name": "Aditya Reddy",
+    "address": {
+     "city": "Ahmedabad",
+     "state": "Gujarat"
+    }
+   },
+   "payment": {
+    "method": "netbanking",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P001",
+     "qty": 1,
+     "price": 2499.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P032",
+     "qty": 1,
+     "price": 1799.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P041",
+     "qty": 1,
+     "price": 749.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P034",
+     "qty": 3,
+     "price": 899.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50014,
+   "placed_at": "2023-01-06T10:44:08",
+   "status": "cancelled",
+   "customer": {
+    "id": 1437,
+    "name": "Pooja Kulkarni",
+    "address": {
+     "city": "Hyderabad",
+     "state": "Telangana"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P033",
+     "qty": 3,
+     "price": 3499.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P045",
+     "qty": 2,
+     "price": 649.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P019",
+     "qty": 3,
+     "price": 2899.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50015,
+   "placed_at": "2023-01-06T13:39:45",
+   "status": "delivered",
+   "customer": {
+    "id": 1072,
+    "name": "Riya Das",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P036",
+     "qty": 1,
+     "price": 1599.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P038",
+     "qty": 2,
+     "price": 1499.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P043",
+     "qty": 5,
+     "price": 549.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50016,
+   "placed_at": "2023-01-06T19:08:04",
+   "status": "delivered",
+   "customer": {
+    "id": 1126,
+    "name": "Zara Singh",
+    "address": {
+     "city": "Kochi",
+     "state": "Kerala"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P018",
+     "qty": 1,
+     "price": 1399.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P023",
+     "qty": 1,
+     "price": 499.0,
+     "discount_pct": 5
+    }
+   ]
+  },
+  {
+   "order_id": 50017,
+   "placed_at": "2023-01-06T20:23:41",
+   "status": "delivered",
+   "customer": {
+    "id": 1238,
+    "name": "Siddharth Verma",
+    "address": {
+     "city": "Kolkata",
+     "state": "West Bengal"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P046",
+     "qty": 5,
+     "price": 349.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P031",
+     "qty": 2,
+     "price": 1299.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50018,
+   "placed_at": "2023-01-07T08:30:37",
+   "status": "delivered",
+   "customer": {
+    "id": 1330,
+    "name": "Riya Iyer",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P048",
+     "qty": 1,
+     "price": 199.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P039",
+     "qty": 1,
+     "price": 2999.0,
+     "discount_pct": 5
+    }
+   ]
+  },
+  {
+   "order_id": 50019,
+   "placed_at": "2023-01-07T11:56:23",
+   "status": "delivered",
+   "customer": {
+    "id": 1283,
+    "name": "Riya Singh",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P035",
+     "qty": 2,
+     "price": 1199.0,
+     "discount_pct": 5
+    },
+    {
+     "sku": "P023",
+     "qty": 2,
+     "price": 499.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P009",
+     "qty": 2,
+     "price": 899.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50020,
+   "placed_at": "2023-01-07T11:57:40",
+   "status": "delivered",
+   "customer": {
+    "id": 1284,
+    "name": "Vivaan Das",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P048",
+     "qty": 1,
+     "price": 199.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P003",
+     "qty": 3,
+     "price": 3299.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P017",
+     "qty": 3,
+     "price": 799.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50021,
+   "placed_at": "2023-01-07T12:20:23",
+   "status": "delivered",
+   "customer": {
+    "id": 1510,
+    "name": "Siddharth Verma",
+    "address": {
+     "city": "Jaipur",
+     "state": "Rajasthan"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P044",
+     "qty": 2,
+     "price": 899.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P035",
+     "qty": 3,
+     "price": 1199.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P041",
+     "qty": 1,
+     "price": 749.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50022,
+   "placed_at": "2023-01-07T19:43:28",
+   "status": "delivered",
+   "customer": {
+    "id": 1471,
+    "name": "Neha Joshi",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P023",
+     "qty": 2,
+     "price": 499.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50023,
+   "placed_at": "2023-01-08T09:14:43",
+   "status": "delivered",
+   "customer": {
+    "id": 1598,
+    "name": "Rahul Singh",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P049",
+     "qty": 1,
+     "price": 449.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50024,
+   "placed_at": "2023-01-08T13:13:58",
+   "status": "delivered",
+   "customer": {
+    "id": 1036,
+    "name": "Kavya Kulkarni",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P042",
+     "qty": 2,
+     "price": 399.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50025,
+   "placed_at": "2023-01-08T13:26:10",
+   "status": "delivered",
+   "customer": {
+    "id": 1291,
+    "name": "Ishaan Iyer",
+    "address": {
+     "city": "Lucknow",
+     "state": "Uttar Pradesh"
+    }
+   },
+   "payment": {
+    "method": "netbanking",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P027",
+     "qty": 1,
+     "price": 699.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P042",
+     "qty": 3,
+     "price": 399.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50026,
+   "placed_at": "2023-01-08T13:32:04",
+   "status": "delivered",
+   "customer": {
+    "id": 1073,
+    "name": "Rahul Sharma",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P006",
+     "qty": 1,
+     "price": 1499.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50027,
+   "placed_at": "2023-01-08T16:31:06",
+   "status": "delivered",
+   "customer": {
+    "id": 1545,
+    "name": "Siddharth Iyer",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P008",
+     "qty": 1,
+     "price": 5499.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P015",
+     "qty": 1,
+     "price": 1199.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50028,
+   "placed_at": "2023-01-08T22:01:24",
+   "status": "delivered",
+   "customer": {
+    "id": 1391,
+    "name": "Zara Menon",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P045",
+     "qty": 1,
+     "price": 649.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P036",
+     "qty": 1,
+     "price": 1599.0,
+     "discount_pct": 5
+    }
+   ]
+  },
+  {
+   "order_id": 50029,
+   "placed_at": "2023-01-09T13:07:03",
+   "status": "returned",
+   "customer": {
+    "id": 1091,
+    "name": "Pooja Menon",
+    "address": {
+     "city": "Pune",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P045",
+     "qty": 2,
+     "price": 649.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P047",
+     "qty": 2,
+     "price": 249.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P006",
+     "qty": 5,
+     "price": 1499.0,
+     "discount_pct": 5
+    },
+    {
+     "sku": "P049",
+     "qty": 2,
+     "price": 449.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50030,
+   "placed_at": "2023-01-09T20:57:53",
+   "status": "delivered",
+   "customer": {
+    "id": 1173,
+    "name": "Rahul Bose",
+    "address": {
+     "city": "Jaipur",
+     "state": "Rajasthan"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P039",
+     "qty": 3,
+     "price": 2999.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P024",
+     "qty": 1,
+     "price": 599.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P001",
+     "qty": 2,
+     "price": 2499.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50031,
+   "placed_at": "2023-01-10T15:02:16",
+   "status": "delivered",
+   "customer": {
+    "id": 1598,
+    "name": "Rahul Singh",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P019",
+     "qty": 1,
+     "price": 2899.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50032,
+   "placed_at": "2023-01-10T17:01:34",
+   "status": "delivered",
+   "customer": {
+    "id": 1129,
+    "name": "Arjun Mehta",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P031",
+     "qty": 1,
+     "price": 1299.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P009",
+     "qty": 2,
+     "price": 899.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P030",
+     "qty": 3,
+     "price": 399.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P039",
+     "qty": 1,
+     "price": 2999.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50033,
+   "placed_at": "2023-01-10T20:20:40",
+   "status": "delivered",
+   "customer": {
+    "id": 1174,
+    "name": "Vivaan Nair",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P039",
+     "qty": 2,
+     "price": 2999.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50034,
+   "placed_at": "2023-01-10T20:47:17",
+   "status": "delivered",
+   "customer": {
+    "id": 1117,
+    "name": "Arjun Bose",
+    "address": {
+     "city": "Hyderabad",
+     "state": "Telangana"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P026",
+     "qty": 3,
+     "price": 449.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P044",
+     "qty": 3,
+     "price": 899.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P040",
+     "qty": 3,
+     "price": 399.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P028",
+     "qty": 5,
+     "price": 299.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50035,
+   "placed_at": "2023-01-11T14:12:05",
+   "status": "delivered",
+   "customer": {
+    "id": 1545,
+    "name": "Siddharth Iyer",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P043",
+     "qty": 5,
+     "price": 549.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50036,
+   "placed_at": "2023-01-11T20:29:28",
+   "status": "delivered",
+   "customer": {
+    "id": 1293,
+    "name": "Rohan Singh",
+    "address": {
+     "city": "Kolkata",
+     "state": "West Bengal"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P026",
+     "qty": 5,
+     "price": 449.0,
+     "discount_pct": 5
+    },
+    {
+     "sku": "P048",
+     "qty": 5,
+     "price": 199.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P044",
+     "qty": 2,
+     "price": 899.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50037,
+   "placed_at": "2023-01-11T20:45:56",
+   "status": "delivered",
+   "customer": {
+    "id": 1385,
+    "name": "Meera Reddy",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P048",
+     "qty": 1,
+     "price": 199.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P049",
+     "qty": 1,
+     "price": 449.0,
+     "discount_pct": 20
+    }
+   ]
+  },
+  {
+   "order_id": 50038,
+   "placed_at": "2023-01-12T10:44:58",
+   "status": "delivered",
+   "customer": {
+    "id": 1234,
+    "name": "Ananya Reddy",
+    "address": {
+     "city": "Kochi",
+     "state": "Kerala"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P032",
+     "qty": 1,
+     "price": 1799.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P048",
+     "qty": 1,
+     "price": 199.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P021",
+     "qty": 5,
+     "price": 1599.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50039,
+   "placed_at": "2023-01-12T15:32:50",
+   "status": "delivered",
+   "customer": {
+    "id": 1106,
+    "name": "Ananya Mehta",
+    "address": {
+     "city": "Chennai",
+     "state": "Tamil Nadu"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P006",
+     "qty": 2,
+     "price": 1499.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50040,
+   "placed_at": "2023-01-12T17:15:07",
+   "status": "delivered",
+   "customer": {
+    "id": 1058,
+    "name": "Diya Bose",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P024",
+     "qty": 2,
+     "price": 599.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50041,
+   "placed_at": "2023-01-12T22:25:22",
+   "status": "delivered",
+   "customer": {
+    "id": 1504,
+    "name": "Zara Joshi",
+    "address": {
+     "city": "Lucknow",
+     "state": "Uttar Pradesh"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P009",
+     "qty": 1,
+     "price": 899.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P046",
+     "qty": 1,
+     "price": 349.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50042,
+   "placed_at": "2023-01-13T18:14:12",
+   "status": "delivered",
+   "customer": {
+    "id": 1314,
+    "name": "Priya Joshi",
+    "address": {
+     "city": "Chennai",
+     "state": "Tamil Nadu"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P024",
+     "qty": 3,
+     "price": 599.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P023",
+     "qty": 5,
+     "price": 499.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50043,
+   "placed_at": "2023-01-14T08:25:26",
+   "status": "delivered",
+   "customer": {
+    "id": 1063,
+    "name": "Saanvi Nair",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P031",
+     "qty": 2,
+     "price": 1299.0,
+     "discount_pct": 5
+    }
+   ]
+  },
+  {
+   "order_id": 50044,
+   "placed_at": "2023-01-14T13:16:49",
+   "status": "delivered",
+   "customer": {
+    "id": 1339,
+    "name": "Aarav Menon",
+    "address": {
+     "city": "Jaipur",
+     "state": "Rajasthan"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P044",
+     "qty": 1,
+     "price": 899.0,
+     "discount_pct": 5
+    }
+   ]
+  },
+  {
+   "order_id": 50045,
+   "placed_at": "2023-01-14T22:25:38",
+   "status": "delivered",
+   "customer": {
+    "id": 1453,
+    "name": "Kavya Singh",
+    "address": {
+     "city": "Chennai",
+     "state": "Tamil Nadu"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P034",
+     "qty": 2,
+     "price": 899.0,
+     "discount_pct": 20
+    }
+   ]
+  },
+  {
+   "order_id": 50046,
+   "placed_at": "2023-01-15T09:09:04",
+   "status": "delivered",
+   "customer": {
+    "id": 1130,
+    "name": "Arjun Nair",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P007",
+     "qty": 1,
+     "price": 2799.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P050",
+     "qty": 2,
+     "price": 699.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P017",
+     "qty": 1,
+     "price": 799.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P037",
+     "qty": 5,
+     "price": 2499.0,
+     "discount_pct": 5
+    }
+   ]
+  },
+  {
+   "order_id": 50047,
+   "placed_at": "2023-01-15T12:03:57",
+   "status": "delivered",
+   "customer": {
+    "id": 1165,
+    "name": "Rahul Iyer",
+    "address": {
+     "city": "Kochi",
+     "state": "Kerala"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P038",
+     "qty": 5,
+     "price": 1499.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50048,
+   "placed_at": "2023-01-15T13:51:09",
+   "status": "delivered",
+   "customer": {
+    "id": 1003,
+    "name": "Aarav Patel",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P014",
+     "qty": 1,
+     "price": 3499.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P037",
+     "qty": 2,
+     "price": 2499.0,
+     "discount_pct": 5
+    }
+   ]
+  },
+  {
+   "order_id": 50049,
+   "placed_at": "2023-01-15T19:31:12",
+   "status": "delivered",
+   "customer": {
+    "id": 1545,
+    "name": "Siddharth Iyer",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P011",
+     "qty": 3,
+     "price": 649.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P004",
+     "qty": 1,
+     "price": 4999.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50050,
+   "placed_at": "2023-01-15T22:58:34",
+   "status": "delivered",
+   "customer": {
+    "id": 1399,
+    "name": "Kabir Bose",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P012",
+     "qty": 2,
+     "price": 1299.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P013",
+     "qty": 1,
+     "price": 2399.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P024",
+     "qty": 2,
+     "price": 599.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P023",
+     "qty": 3,
+     "price": 499.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50051,
+   "placed_at": "2023-01-16T09:26:11",
+   "status": "delivered",
+   "customer": {
+    "id": 1034,
+    "name": "Meera Sharma",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P039",
+     "qty": 5,
+     "price": 2999.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P032",
+     "qty": 1,
+     "price": 1799.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P034",
+     "qty": 5,
+     "price": 899.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P004",
+     "qty": 2,
+     "price": 4999.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50052,
+   "placed_at": "2023-01-16T10:49:49",
+   "status": "delivered",
+   "customer": {
+    "id": 1042,
+    "name": "Vikram Kulkarni",
+    "address": {
+     "city": "Pune",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P019",
+     "qty": 1,
+     "price": 2899.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P020",
+     "qty": 1,
+     "price": 549.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50053,
+   "placed_at": "2023-01-16T13:39:31",
+   "status": "delivered",
+   "customer": {
+    "id": 1540,
+    "name": "Kavya Sharma",
+    "address": {
+     "city": "Lucknow",
+     "state": "Uttar Pradesh"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P011",
+     "qty": 1,
+     "price": 649.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P028",
+     "qty": 1,
+     "price": 299.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P039",
+     "qty": 2,
+     "price": 2999.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50054,
+   "placed_at": "2023-01-17T10:13:36",
+   "status": "delivered",
+   "customer": {
+    "id": 1147,
+    "name": "Arjun Nair",
+    "address": {
+     "city": "Pune",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P047",
+     "qty": 1,
+     "price": 249.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50055,
+   "placed_at": "2023-01-17T13:12:56",
+   "status": "delivered",
+   "customer": {
+    "id": 1576,
+    "name": "Meera Patel",
+    "address": {
+     "city": "Kolkata",
+     "state": "West Bengal"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P038",
+     "qty": 1,
+     "price": 1499.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50056,
+   "placed_at": "2023-01-17T16:14:34",
+   "status": "delivered",
+   "customer": {
+    "id": 1558,
+    "name": "Aditya Gupta",
+    "address": {
+     "city": "Kolkata",
+     "state": "West Bengal"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P047",
+     "qty": 1,
+     "price": 249.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P021",
+     "qty": 3,
+     "price": 1599.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P036",
+     "qty": 1,
+     "price": 1599.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P027",
+     "qty": 1,
+     "price": 699.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50057,
+   "placed_at": "2023-01-17T22:35:46",
+   "status": "delivered",
+   "customer": {
+    "id": 1593,
+    "name": "Saanvi Joshi",
+    "address": {
+     "city": "Chennai",
+     "state": "Tamil Nadu"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P022",
+     "qty": 1,
+     "price": 1299.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50058,
+   "placed_at": "2023-01-18T14:08:07",
+   "status": "delivered",
+   "customer": {
+    "id": 1478,
+    "name": "Siddharth Reddy",
+    "address": {
+     "city": "Kolkata",
+     "state": "West Bengal"
+    }
+   },
+   "payment": {
+    "method": "netbanking",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P020",
+     "qty": 2,
+     "price": 549.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P040",
+     "qty": 3,
+     "price": 399.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P022",
+     "qty": 2,
+     "price": 1299.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P011",
+     "qty": 1,
+     "price": 649.0,
+     "discount_pct": 20
+    }
+   ]
+  },
+  {
+   "order_id": 50059,
+   "placed_at": "2023-01-18T16:07:03",
+   "status": "delivered",
+   "customer": {
+    "id": 1545,
+    "name": "Siddharth Iyer",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P029",
+     "qty": 5,
+     "price": 349.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P031",
+     "qty": 5,
+     "price": 1299.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50060,
+   "placed_at": "2023-01-18T19:40:55",
+   "status": "delivered",
+   "customer": {
+    "id": 1065,
+    "name": "Diya Sharma",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P043",
+     "qty": 1,
+     "price": 549.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P041",
+     "qty": 2,
+     "price": 749.0,
+     "discount_pct": 5
+    },
+    {
+     "sku": "P011",
+     "qty": 1,
+     "price": 649.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50061,
+   "placed_at": "2023-01-19T10:48:09",
+   "status": "delivered",
+   "customer": {
+    "id": 1201,
+    "name": "Priya Das",
+    "address": {
+     "city": "Kolkata",
+     "state": "West Bengal"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P009",
+     "qty": 1,
+     "price": 899.0,
+     "discount_pct": 5
+    },
+    {
+     "sku": "P049",
+     "qty": 1,
+     "price": 449.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P013",
+     "qty": 2,
+     "price": 2399.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P022",
+     "qty": 5,
+     "price": 1299.0,
+     "discount_pct": 20
+    }
+   ]
+  },
+  {
+   "order_id": 50062,
+   "placed_at": "2023-01-19T12:28:10",
+   "status": "delivered",
+   "customer": {
+    "id": 1494,
+    "name": "Saanvi Bose",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "netbanking",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P046",
+     "qty": 1,
+     "price": 349.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P039",
+     "qty": 3,
+     "price": 2999.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50063,
+   "placed_at": "2023-01-19T13:17:52",
+   "status": "delivered",
+   "customer": {
+    "id": 1046,
+    "name": "Arjun Singh",
+    "address": {
+     "city": "Jaipur",
+     "state": "Rajasthan"
+    }
+   },
+   "payment": {
+    "method": "netbanking",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P047",
+     "qty": 1,
+     "price": 249.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P040",
+     "qty": 1,
+     "price": 399.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50064,
+   "placed_at": "2023-01-19T18:11:24",
+   "status": "delivered",
+   "customer": {
+    "id": 1284,
+    "name": "Vivaan Das",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P048",
+     "qty": 1,
+     "price": 199.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P041",
+     "qty": 3,
+     "price": 749.0,
+     "discount_pct": 20
+    }
+   ]
+  },
+  {
+   "order_id": 50065,
+   "placed_at": "2023-01-19T19:33:12",
+   "status": "delivered",
+   "customer": {
+    "id": 1330,
+    "name": "Riya Iyer",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P020",
+     "qty": 2,
+     "price": 549.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P048",
+     "qty": 2,
+     "price": 199.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50066,
+   "placed_at": "2023-01-19T20:30:47",
+   "status": "delivered",
+   "customer": {
+    "id": 1243,
+    "name": "Kavya Khan",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P033",
+     "qty": 1,
+     "price": 3499.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50067,
+   "placed_at": "2023-01-19T21:11:19",
+   "status": "delivered",
+   "customer": {
+    "id": 1329,
+    "name": "Ishaan Joshi",
+    "address": {
+     "city": "Lucknow",
+     "state": "Uttar Pradesh"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P009",
+     "qty": 1,
+     "price": 899.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50068,
+   "placed_at": "2023-01-19T22:04:10",
+   "status": "delivered",
+   "customer": {
+    "id": 1071,
+    "name": "Saanvi Khan",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P015",
+     "qty": 1,
+     "price": 1199.0,
+     "discount_pct": 20
+    }
+   ]
+  },
+  {
+   "order_id": 50069,
+   "placed_at": "2023-01-20T10:07:04",
+   "status": "delivered",
+   "customer": {
+    "id": 1347,
+    "name": "Aditya Bose",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P042",
+     "qty": 2,
+     "price": 399.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P010",
+     "qty": 1,
+     "price": 499.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P044",
+     "qty": 1,
+     "price": 899.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50070,
+   "placed_at": "2023-01-20T15:52:00",
+   "status": "delivered",
+   "customer": {
+    "id": 1373,
+    "name": "Neha Nair",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P047",
+     "qty": 2,
+     "price": 249.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50071,
+   "placed_at": "2023-01-20T19:17:42",
+   "status": "delivered",
+   "customer": {
+    "id": 1185,
+    "name": "Kavya Mehta",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P015",
+     "qty": 1,
+     "price": 1199.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P029",
+     "qty": 3,
+     "price": 349.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P043",
+     "qty": 2,
+     "price": 549.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50072,
+   "placed_at": "2023-01-21T10:03:02",
+   "status": "delivered",
+   "customer": {
+    "id": 1307,
+    "name": "Aditya Patel",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P045",
+     "qty": 1,
+     "price": 649.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50073,
+   "placed_at": "2023-01-21T10:48:50",
+   "status": "delivered",
+   "customer": {
+    "id": 1556,
+    "name": "Riya Sharma",
+    "address": {
+     "city": "Ahmedabad",
+     "state": "Gujarat"
+    }
+   },
+   "payment": {
+    "method": "netbanking",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P049",
+     "qty": 5,
+     "price": 449.0,
+     "discount_pct": 5
+    }
+   ]
+  },
+  {
+   "order_id": 50074,
+   "placed_at": "2023-01-21T12:50:33",
+   "status": "delivered",
+   "customer": {
+    "id": 1166,
+    "name": "Pooja Iyer",
+    "address": {
+     "city": "Pune",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P004",
+     "qty": 2,
+     "price": 4999.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50075,
+   "placed_at": "2023-01-21T12:53:23",
+   "status": "delivered",
+   "customer": {
+    "id": 1330,
+    "name": "Riya Iyer",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P027",
+     "qty": 1,
+     "price": 699.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P020",
+     "qty": 1,
+     "price": 549.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50076,
+   "placed_at": "2023-01-21T15:17:50",
+   "status": "returned",
+   "customer": {
+    "id": 1207,
+    "name": "Zara Menon",
+    "address": {
+     "city": "Lucknow",
+     "state": "Uttar Pradesh"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P028",
+     "qty": 2,
+     "price": 299.0,
+     "discount_pct": 20
+    }
+   ]
+  },
+  {
+   "order_id": 50077,
+   "placed_at": "2023-01-21T21:34:55",
+   "status": "delivered",
+   "customer": {
+    "id": 1504,
+    "name": "Zara Joshi",
+    "address": {
+     "city": "Lucknow",
+     "state": "Uttar Pradesh"
+    }
+   },
+   "payment": {
+    "method": "netbanking",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P004",
+     "qty": 1,
+     "price": 4999.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P040",
+     "qty": 1,
+     "price": 399.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P048",
+     "qty": 5,
+     "price": 199.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P027",
+     "qty": 1,
+     "price": 699.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50078,
+   "placed_at": "2023-01-22T20:04:53",
+   "status": "delivered",
+   "customer": {
+    "id": 1036,
+    "name": "Kavya Kulkarni",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P036",
+     "qty": 1,
+     "price": 1599.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50079,
+   "placed_at": "2023-01-22T21:01:15",
+   "status": "delivered",
+   "customer": {
+    "id": 1545,
+    "name": "Siddharth Iyer",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P001",
+     "qty": 1,
+     "price": 2499.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50080,
+   "placed_at": "2023-01-23T08:58:51",
+   "status": "delivered",
+   "customer": {
+    "id": 1428,
+    "name": "Aditya Das",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P001",
+     "qty": 1,
+     "price": 2499.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50081,
+   "placed_at": "2023-01-23T14:57:21",
+   "status": "cancelled",
+   "customer": {
+    "id": 1084,
+    "name": "Pooja Patel",
+    "address": {
+     "city": "Chennai",
+     "state": "Tamil Nadu"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P024",
+     "qty": 5,
+     "price": 599.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P019",
+     "qty": 2,
+     "price": 2899.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P041",
+     "qty": 2,
+     "price": 749.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P045",
+     "qty": 2,
+     "price": 649.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50082,
+   "placed_at": "2023-01-24T09:09:35",
+   "status": "delivered",
+   "customer": {
+    "id": 1182,
+    "name": "Zara Mehta",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "netbanking",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P047",
+     "qty": 1,
+     "price": 249.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50083,
+   "placed_at": "2023-01-24T10:32:07",
+   "status": "delivered",
+   "customer": {
+    "id": 1243,
+    "name": "Kavya Khan",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P038",
+     "qty": 1,
+     "price": 1499.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P040",
+     "qty": 2,
+     "price": 399.0,
+     "discount_pct": 20
+    }
+   ]
+  },
+  {
+   "order_id": 50084,
+   "placed_at": "2023-01-24T10:57:27",
+   "status": "delivered",
+   "customer": {
+    "id": 1345,
+    "name": "Siddharth Singh",
+    "address": {
+     "city": "Chennai",
+     "state": "Tamil Nadu"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P025",
+     "qty": 5,
+     "price": 1199.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P035",
+     "qty": 3,
+     "price": 1199.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P018",
+     "qty": 2,
+     "price": 1399.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50085,
+   "placed_at": "2023-01-24T20:37:16",
+   "status": "returned",
+   "customer": {
+    "id": 1293,
+    "name": "Rohan Singh",
+    "address": {
+     "city": "Kolkata",
+     "state": "West Bengal"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P045",
+     "qty": 1,
+     "price": 649.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P031",
+     "qty": 1,
+     "price": 1299.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50086,
+   "placed_at": "2023-01-24T21:18:33",
+   "status": "delivered",
+   "customer": {
+    "id": 1450,
+    "name": "Kabir Iyer",
+    "address": {
+     "city": "Pune",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P048",
+     "qty": 1,
+     "price": 199.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50087,
+   "placed_at": "2023-01-25T13:35:07",
+   "status": "delivered",
+   "customer": {
+    "id": 1508,
+    "name": "Neha Menon",
+    "address": {
+     "city": "Chennai",
+     "state": "Tamil Nadu"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P015",
+     "qty": 1,
+     "price": 1199.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P032",
+     "qty": 1,
+     "price": 1799.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50088,
+   "placed_at": "2023-01-25T20:05:05",
+   "status": "delivered",
+   "customer": {
+    "id": 1072,
+    "name": "Riya Das",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "netbanking",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P026",
+     "qty": 2,
+     "price": 449.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P004",
+     "qty": 1,
+     "price": 4999.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P009",
+     "qty": 2,
+     "price": 899.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P016",
+     "qty": 5,
+     "price": 999.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50089,
+   "placed_at": "2023-01-26T08:02:02",
+   "status": "delivered",
+   "customer": {
+    "id": 1073,
+    "name": "Rahul Sharma",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P050",
+     "qty": 1,
+     "price": 699.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50090,
+   "placed_at": "2023-01-26T13:11:21",
+   "status": "delivered",
+   "customer": {
+    "id": 1331,
+    "name": "Vivaan Gupta",
+    "address": {
+     "city": "Pune",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P027",
+     "qty": 1,
+     "price": 699.0,
+     "discount_pct": 5
+    }
+   ]
+  },
+  {
+   "order_id": 50091,
+   "placed_at": "2023-01-26T15:51:52",
+   "status": "cancelled",
+   "customer": {
+    "id": 1051,
+    "name": "Pooja Joshi",
+    "address": {
+     "city": "Kolkata",
+     "state": "West Bengal"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P025",
+     "qty": 2,
+     "price": 1199.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P040",
+     "qty": 2,
+     "price": 399.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50092,
+   "placed_at": "2023-01-26T15:59:14",
+   "status": "delivered",
+   "customer": {
+    "id": 1479,
+    "name": "Kavya Singh",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P040",
+     "qty": 1,
+     "price": 399.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P036",
+     "qty": 1,
+     "price": 1599.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50093,
+   "placed_at": "2023-01-26T17:11:25",
+   "status": "delivered",
+   "customer": {
+    "id": 1057,
+    "name": "Kabir Das",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P004",
+     "qty": 1,
+     "price": 4999.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P044",
+     "qty": 2,
+     "price": 899.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50094,
+   "placed_at": "2023-01-26T21:38:19",
+   "status": "delivered",
+   "customer": {
+    "id": 1505,
+    "name": "Zara Gupta",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P026",
+     "qty": 5,
+     "price": 449.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P029",
+     "qty": 5,
+     "price": 349.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P028",
+     "qty": 2,
+     "price": 299.0,
+     "discount_pct": 20
+    }
+   ]
+  },
+  {
+   "order_id": 50095,
+   "placed_at": "2023-01-26T21:55:09",
+   "status": "delivered",
+   "customer": {
+    "id": 1308,
+    "name": "Pooja Nair",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P042",
+     "qty": 1,
+     "price": 399.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P001",
+     "qty": 2,
+     "price": 2499.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50096,
+   "placed_at": "2023-01-26T22:30:11",
+   "status": "delivered",
+   "customer": {
+    "id": 1118,
+    "name": "Meera Menon",
+    "address": {
+     "city": "Kochi",
+     "state": "Kerala"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P034",
+     "qty": 3,
+     "price": 899.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50097,
+   "placed_at": "2023-01-27T09:49:16",
+   "status": "cancelled",
+   "customer": {
+    "id": 1166,
+    "name": "Pooja Iyer",
+    "address": {
+     "city": "Pune",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P001",
+     "qty": 5,
+     "price": 2499.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P029",
+     "qty": 5,
+     "price": 349.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P017",
+     "qty": 3,
+     "price": 799.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50098,
+   "placed_at": "2023-01-27T12:09:17",
+   "status": "delivered",
+   "customer": {
+    "id": 1421,
+    "name": "Ishaan Mehta",
+    "address": {
+     "city": "Kochi",
+     "state": "Kerala"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P040",
+     "qty": 2,
+     "price": 399.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P009",
+     "qty": 1,
+     "price": 899.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50099,
+   "placed_at": "2023-01-27T13:47:45",
+   "status": "cancelled",
+   "customer": {
+    "id": 1545,
+    "name": "Siddharth Iyer",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P029",
+     "qty": 5,
+     "price": 349.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P024",
+     "qty": 1,
+     "price": 599.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P050",
+     "qty": 1,
+     "price": 699.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50100,
+   "placed_at": "2023-01-27T14:04:54",
+   "status": "delivered",
+   "customer": {
+    "id": 1513,
+    "name": "Vivaan Bose",
+    "address": {
+     "city": "Kolkata",
+     "state": "West Bengal"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P030",
+     "qty": 3,
+     "price": 399.0,
+     "discount_pct": 20
+    }
+   ]
+  },
+  {
+   "order_id": 50101,
+   "placed_at": "2023-01-27T14:39:26",
+   "status": "delivered",
+   "customer": {
+    "id": 1505,
+    "name": "Zara Gupta",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P049",
+     "qty": 3,
+     "price": 449.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P043",
+     "qty": 1,
+     "price": 549.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P027",
+     "qty": 1,
+     "price": 699.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P048",
+     "qty": 2,
+     "price": 199.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50102,
+   "placed_at": "2023-01-27T15:25:34",
+   "status": "delivered",
+   "customer": {
+    "id": 1562,
+    "name": "Vikram Singh",
+    "address": {
+     "city": "Kolkata",
+     "state": "West Bengal"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P044",
+     "qty": 1,
+     "price": 899.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P015",
+     "qty": 1,
+     "price": 1199.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50103,
+   "placed_at": "2023-01-27T17:32:45",
+   "status": "delivered",
+   "customer": {
+    "id": 1497,
+    "name": "Arjun Reddy",
+    "address": {
+     "city": "Kochi",
+     "state": "Kerala"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P034",
+     "qty": 1,
+     "price": 899.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P041",
+     "qty": 3,
+     "price": 749.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P030",
+     "qty": 1,
+     "price": 399.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P014",
+     "qty": 2,
+     "price": 3499.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50104,
+   "placed_at": "2023-01-27T21:32:41",
+   "status": "delivered",
+   "customer": {
+    "id": 1087,
+    "name": "Riya Sharma",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P048",
+     "qty": 1,
+     "price": 199.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50105,
+   "placed_at": "2023-01-27T21:49:59",
+   "status": "delivered",
+   "customer": {
+    "id": 1250,
+    "name": "Meera Verma",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P027",
+     "qty": 1,
+     "price": 699.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P041",
+     "qty": 1,
+     "price": 749.0,
+     "discount_pct": 20
+    }
+   ]
+  },
+  {
+   "order_id": 50106,
+   "placed_at": "2023-01-27T22:28:31",
+   "status": "delivered",
+   "customer": {
+    "id": 1108,
+    "name": "Arjun Joshi",
+    "address": {
+     "city": "Kochi",
+     "state": "Kerala"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P007",
+     "qty": 5,
+     "price": 2799.0,
+     "discount_pct": 5
+    }
+   ]
+  },
+  {
+   "order_id": 50107,
+   "placed_at": "2023-01-28T08:27:45",
+   "status": "delivered",
+   "customer": {
+    "id": 1401,
+    "name": "Meera Verma",
+    "address": {
+     "city": "Pune",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P018",
+     "qty": 1,
+     "price": 1399.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P036",
+     "qty": 3,
+     "price": 1599.0,
+     "discount_pct": 5
+    },
+    {
+     "sku": "P025",
+     "qty": 1,
+     "price": 1199.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50108,
+   "placed_at": "2023-01-28T14:38:33",
+   "status": "delivered",
+   "customer": {
+    "id": 1125,
+    "name": "Rohan Menon",
+    "address": {
+     "city": "Pune",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P042",
+     "qty": 5,
+     "price": 399.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50109,
+   "placed_at": "2023-01-28T15:18:19",
+   "status": "delivered",
+   "customer": {
+    "id": 1229,
+    "name": "Rohan Kulkarni",
+    "address": {
+     "city": "Hyderabad",
+     "state": "Telangana"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P041",
+     "qty": 1,
+     "price": 749.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50110,
+   "placed_at": "2023-01-28T19:28:12",
+   "status": "delivered",
+   "customer": {
+    "id": 1207,
+    "name": "Zara Menon",
+    "address": {
+     "city": "Lucknow",
+     "state": "Uttar Pradesh"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P004",
+     "qty": 1,
+     "price": 4999.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P014",
+     "qty": 2,
+     "price": 3499.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50111,
+   "placed_at": "2023-01-28T22:47:02",
+   "status": "delivered",
+   "customer": {
+    "id": 1509,
+    "name": "Saanvi Sharma",
+    "address": {
+     "city": "Kolkata",
+     "state": "West Bengal"
+    }
+   },
+   "payment": {
+    "method": "netbanking",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P012",
+     "qty": 3,
+     "price": 1299.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P025",
+     "qty": 2,
+     "price": 1199.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P031",
+     "qty": 1,
+     "price": 1299.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50112,
+   "placed_at": "2023-01-29T08:06:21",
+   "status": "delivered",
+   "customer": {
+    "id": 1293,
+    "name": "Rohan Singh",
+    "address": {
+     "city": "Kolkata",
+     "state": "West Bengal"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P024",
+     "qty": 5,
+     "price": 599.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P019",
+     "qty": 1,
+     "price": 2899.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50113,
+   "placed_at": "2023-01-29T08:23:01",
+   "status": "delivered",
+   "customer": {
+    "id": 1015,
+    "name": "Pooja Joshi",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P048",
+     "qty": 2,
+     "price": 199.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50114,
+   "placed_at": "2023-01-29T08:54:47",
+   "status": "delivered",
+   "customer": {
+    "id": 1223,
+    "name": "Vivaan Bose",
+    "address": {
+     "city": "Hyderabad",
+     "state": "Telangana"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P014",
+     "qty": 3,
+     "price": 3499.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P046",
+     "qty": 1,
+     "price": 349.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P018",
+     "qty": 2,
+     "price": 1399.0,
+     "discount_pct": 5
+    },
+    {
+     "sku": "P028",
+     "qty": 1,
+     "price": 299.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50115,
+   "placed_at": "2023-01-29T10:15:36",
+   "status": "delivered",
+   "customer": {
+    "id": 1052,
+    "name": "Ananya Khan",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P016",
+     "qty": 1,
+     "price": 999.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50116,
+   "placed_at": "2023-01-29T10:39:23",
+   "status": "delivered",
+   "customer": {
+    "id": 1032,
+    "name": "Vikram Kulkarni",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P050",
+     "qty": 1,
+     "price": 699.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P035",
+     "qty": 1,
+     "price": 1199.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P036",
+     "qty": 1,
+     "price": 1599.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50117,
+   "placed_at": "2023-01-29T11:54:11",
+   "status": "delivered",
+   "customer": {
+    "id": 1224,
+    "name": "Arjun Joshi",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P002",
+     "qty": 1,
+     "price": 1799.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P003",
+     "qty": 5,
+     "price": 3299.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P024",
+     "qty": 5,
+     "price": 599.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50118,
+   "placed_at": "2023-01-29T12:19:04",
+   "status": "delivered",
+   "customer": {
+    "id": 1011,
+    "name": "Rohan Joshi",
+    "address": {
+     "city": "Hyderabad",
+     "state": "Telangana"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P047",
+     "qty": 1,
+     "price": 249.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P042",
+     "qty": 1,
+     "price": 399.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P025",
+     "qty": 5,
+     "price": 1199.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P021",
+     "qty": 1,
+     "price": 1599.0,
+     "discount_pct": 20
+    }
+   ]
+  },
+  {
+   "order_id": 50119,
+   "placed_at": "2023-01-29T18:47:32",
+   "status": "delivered",
+   "customer": {
+    "id": 1100,
+    "name": "Rahul Khan",
+    "address": {
+     "city": "Hyderabad",
+     "state": "Telangana"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P006",
+     "qty": 1,
+     "price": 1499.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50120,
+   "placed_at": "2023-01-30T09:19:06",
+   "status": "returned",
+   "customer": {
+    "id": 1552,
+    "name": "Neha Singh",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P049",
+     "qty": 5,
+     "price": 449.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P006",
+     "qty": 1,
+     "price": 1499.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P019",
+     "qty": 1,
+     "price": 2899.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50121,
+   "placed_at": "2023-01-30T10:50:59",
+   "status": "delivered",
+   "customer": {
+    "id": 1321,
+    "name": "Vivaan Patel",
+    "address": {
+     "city": "Lucknow",
+     "state": "Uttar Pradesh"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P029",
+     "qty": 2,
+     "price": 349.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P011",
+     "qty": 5,
+     "price": 649.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P034",
+     "qty": 1,
+     "price": 899.0,
+     "discount_pct": 5
+    },
+    {
+     "sku": "P033",
+     "qty": 1,
+     "price": 3499.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50122,
+   "placed_at": "2023-01-30T11:59:52",
+   "status": "delivered",
+   "customer": {
+    "id": 1598,
+    "name": "Rahul Singh",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P008",
+     "qty": 1,
+     "price": 5499.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50123,
+   "placed_at": "2023-01-30T15:36:56",
+   "status": "returned",
+   "customer": {
+    "id": 1416,
+    "name": "Arjun Bose",
+    "address": {
+     "city": "Lucknow",
+     "state": "Uttar Pradesh"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P014",
+     "qty": 1,
+     "price": 3499.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P033",
+     "qty": 3,
+     "price": 3499.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50124,
+   "placed_at": "2023-01-30T15:37:31",
+   "status": "delivered",
+   "customer": {
+    "id": 1183,
+    "name": "Aarav Bose",
+    "address": {
+     "city": "Jaipur",
+     "state": "Rajasthan"
+    }
+   },
+   "payment": {
+    "method": "netbanking",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P034",
+     "qty": 1,
+     "price": 899.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P038",
+     "qty": 2,
+     "price": 1499.0,
+     "discount_pct": 10
+    }
+   ]
+  },
+  {
+   "order_id": 50125,
+   "placed_at": "2023-01-30T19:03:47",
+   "status": "delivered",
+   "customer": {
+    "id": 1063,
+    "name": "Saanvi Nair",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P009",
+     "qty": 1,
+     "price": 899.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P050",
+     "qty": 1,
+     "price": 699.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50126,
+   "placed_at": "2023-01-30T19:29:40",
+   "status": "delivered",
+   "customer": {
+    "id": 1356,
+    "name": "Ananya Verma",
+    "address": {
+     "city": "Pune",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P006",
+     "qty": 1,
+     "price": 1499.0,
+     "discount_pct": 5
+    },
+    {
+     "sku": "P012",
+     "qty": 1,
+     "price": 1299.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P009",
+     "qty": 2,
+     "price": 899.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50127,
+   "placed_at": "2023-02-01T08:22:40",
+   "status": "delivered",
+   "customer": {
+    "id": 1521,
+    "name": "Arjun Menon",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P046",
+     "qty": 1,
+     "price": 349.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50128,
+   "placed_at": "2023-02-01T11:39:46",
+   "status": "cancelled",
+   "customer": {
+    "id": 1545,
+    "name": "Siddharth Iyer",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P014",
+     "qty": 2,
+     "price": 3499.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P044",
+     "qty": 2,
+     "price": 899.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50129,
+   "placed_at": "2023-02-01T18:58:08",
+   "status": "delivered",
+   "customer": {
+    "id": 1242,
+    "name": "Ananya Bose",
+    "address": {
+     "city": "Kochi",
+     "state": "Kerala"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P001",
+     "qty": 1,
+     "price": 2499.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P031",
+     "qty": 5,
+     "price": 1299.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P038",
+     "qty": 1,
+     "price": 1499.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50130,
+   "placed_at": "2023-02-01T22:51:53",
+   "status": "delivered",
+   "customer": {
+    "id": 1289,
+    "name": "Saanvi Singh",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P041",
+     "qty": 1,
+     "price": 749.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P047",
+     "qty": 1,
+     "price": 249.0,
+     "discount_pct": 5
+    },
+    {
+     "sku": "P004",
+     "qty": 3,
+     "price": 4999.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P015",
+     "qty": 5,
+     "price": 1199.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50131,
+   "placed_at": "2023-02-02T15:44:04",
+   "status": "delivered",
+   "customer": {
+    "id": 1347,
+    "name": "Aditya Bose",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P005",
+     "qty": 1,
+     "price": 399.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P048",
+     "qty": 2,
+     "price": 199.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P021",
+     "qty": 3,
+     "price": 1599.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50132,
+   "placed_at": "2023-02-02T15:51:55",
+   "status": "delivered",
+   "customer": {
+    "id": 1399,
+    "name": "Kabir Bose",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P046",
+     "qty": 1,
+     "price": 349.0,
+     "discount_pct": 30
+    },
+    {
+     "sku": "P026",
+     "qty": 3,
+     "price": 449.0,
+     "discount_pct": 5
+    },
+    {
+     "sku": "P048",
+     "qty": 5,
+     "price": 199.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50133,
+   "placed_at": "2023-02-02T20:48:16",
+   "status": "cancelled",
+   "customer": {
+    "id": 1067,
+    "name": "Riya Gupta",
+    "address": {
+     "city": "Chennai",
+     "state": "Tamil Nadu"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P047",
+     "qty": 1,
+     "price": 249.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50134,
+   "placed_at": "2023-02-02T21:08:33",
+   "status": "delivered",
+   "customer": {
+    "id": 1504,
+    "name": "Zara Joshi",
+    "address": {
+     "city": "Lucknow",
+     "state": "Uttar Pradesh"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P005",
+     "qty": 2,
+     "price": 399.0,
+     "discount_pct": 20
+    }
+   ]
+  },
+  {
+   "order_id": 50135,
+   "placed_at": "2023-02-03T10:19:34",
+   "status": "delivered",
+   "customer": {
+    "id": 1307,
+    "name": "Aditya Patel",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P049",
+     "qty": 2,
+     "price": 449.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P002",
+     "qty": 1,
+     "price": 1799.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P033",
+     "qty": 1,
+     "price": 3499.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P011",
+     "qty": 2,
+     "price": 649.0,
+     "discount_pct": 5
+    }
+   ]
+  },
+  {
+   "order_id": 50136,
+   "placed_at": "2023-02-03T10:39:44",
+   "status": "delivered",
+   "customer": {
+    "id": 1157,
+    "name": "Rohan Das",
+    "address": {
+     "city": "Jaipur",
+     "state": "Rajasthan"
+    }
+   },
+   "payment": {
+    "method": "netbanking",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P006",
+     "qty": 1,
+     "price": 1499.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P044",
+     "qty": 1,
+     "price": 899.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P024",
+     "qty": 5,
+     "price": 599.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P043",
+     "qty": 3,
+     "price": 549.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50137,
+   "placed_at": "2023-02-03T10:51:08",
+   "status": "delivered",
+   "customer": {
+    "id": 1096,
+    "name": "Pooja Gupta",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P034",
+     "qty": 3,
+     "price": 899.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50138,
+   "placed_at": "2023-02-03T16:56:56",
+   "status": "delivered",
+   "customer": {
+    "id": 1435,
+    "name": "Siddharth Iyer",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P035",
+     "qty": 1,
+     "price": 1199.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P047",
+     "qty": 1,
+     "price": 249.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50139,
+   "placed_at": "2023-02-04T13:09:42",
+   "status": "delivered",
+   "customer": {
+    "id": 1360,
+    "name": "Neha Mehta",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P024",
+     "qty": 1,
+     "price": 599.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P005",
+     "qty": 1,
+     "price": 399.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P028",
+     "qty": 1,
+     "price": 299.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50140,
+   "placed_at": "2023-02-04T13:47:34",
+   "status": "delivered",
+   "customer": {
+    "id": 1152,
+    "name": "Diya Patel",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P050",
+     "qty": 2,
+     "price": 699.0,
+     "discount_pct": 20
+    }
+   ]
+  },
+  {
+   "order_id": 50141,
+   "placed_at": "2023-02-04T13:48:54",
+   "status": "delivered",
+   "customer": {
+    "id": 1129,
+    "name": "Arjun Mehta",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P049",
+     "qty": 5,
+     "price": 449.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50142,
+   "placed_at": "2023-02-04T21:26:14",
+   "status": "delivered",
+   "customer": {
+    "id": 1445,
+    "name": "Kavya Kulkarni",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P045",
+     "qty": 3,
+     "price": 649.0,
+     "discount_pct": 10
+    },
+    {
+     "sku": "P034",
+     "qty": 2,
+     "price": 899.0,
+     "discount_pct": 5
+    },
+    {
+     "sku": "P047",
+     "qty": 3,
+     "price": 249.0,
+     "discount_pct": 5
+    }
+   ]
+  },
+  {
+   "order_id": 50143,
+   "placed_at": "2023-02-04T22:42:28",
+   "status": "delivered",
+   "customer": {
+    "id": 1052,
+    "name": "Ananya Khan",
+    "address": {
+     "city": "Delhi",
+     "state": "Delhi"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "web"
+   },
+   "items": [
+    {
+     "sku": "P033",
+     "qty": 3,
+     "price": 3499.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P014",
+     "qty": 1,
+     "price": 3499.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P039",
+     "qty": 5,
+     "price": 2999.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50144,
+   "placed_at": "2023-02-05T11:06:19",
+   "status": "delivered",
+   "customer": {
+    "id": 1060,
+    "name": "Ananya Khan",
+    "address": {
+     "city": "Chennai",
+     "state": "Tamil Nadu"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P046",
+     "qty": 2,
+     "price": 349.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P015",
+     "qty": 1,
+     "price": 1199.0,
+     "discount_pct": 5
+    },
+    {
+     "sku": "P009",
+     "qty": 3,
+     "price": 899.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50145,
+   "placed_at": "2023-02-05T13:43:22",
+   "status": "delivered",
+   "customer": {
+    "id": 1271,
+    "name": "Zara Kulkarni",
+    "address": {
+     "city": "Hyderabad",
+     "state": "Telangana"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P029",
+     "qty": 3,
+     "price": 349.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P028",
+     "qty": 5,
+     "price": 299.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P039",
+     "qty": 1,
+     "price": 2999.0,
+     "discount_pct": 20
+    },
+    {
+     "sku": "P012",
+     "qty": 5,
+     "price": 1299.0,
+     "discount_pct": 15
+    }
+   ]
+  },
+  {
+   "order_id": 50146,
+   "placed_at": "2023-02-05T14:20:05",
+   "status": "delivered",
+   "customer": {
+    "id": 1065,
+    "name": "Diya Sharma",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P028",
+     "qty": 1,
+     "price": 299.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50147,
+   "placed_at": "2023-02-05T14:36:20",
+   "status": "delivered",
+   "customer": {
+    "id": 1334,
+    "name": "Kabir Verma",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "card",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P048",
+     "qty": 1,
+     "price": 199.0,
+     "discount_pct": 5
+    }
+   ]
+  },
+  {
+   "order_id": 50148,
+   "placed_at": "2023-02-05T17:07:37",
+   "status": "delivered",
+   "customer": {
+    "id": 1072,
+    "name": "Riya Das",
+    "address": {
+     "city": "Mumbai",
+     "state": "Maharashtra"
+    }
+   },
+   "payment": {
+    "method": "COD",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P050",
+     "qty": 5,
+     "price": 699.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P015",
+     "qty": 3,
+     "price": 1199.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P005",
+     "qty": 1,
+     "price": 399.0,
+     "discount_pct": 0
+    }
+   ]
+  },
+  {
+   "order_id": 50149,
+   "placed_at": "2023-02-05T19:06:45",
+   "status": "delivered",
+   "customer": {
+    "id": 1116,
+    "name": "Ananya Bose",
+    "address": {
+     "city": "Hyderabad",
+     "state": "Telangana"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "marketplace"
+   },
+   "items": [
+    {
+     "sku": "P008",
+     "qty": 2,
+     "price": 5499.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P024",
+     "qty": 2,
+     "price": 599.0,
+     "discount_pct": 30
+    }
+   ]
+  },
+  {
+   "order_id": 50150,
+   "placed_at": "2023-02-05T19:18:55",
+   "status": "delivered",
+   "customer": {
+    "id": 1578,
+    "name": "Rohan Khan",
+    "address": {
+     "city": "Bengaluru",
+     "state": "Karnataka"
+    }
+   },
+   "payment": {
+    "method": "UPI",
+    "channel": "app"
+   },
+   "items": [
+    {
+     "sku": "P026",
+     "qty": 1,
+     "price": 449.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P003",
+     "qty": 3,
+     "price": 3299.0,
+     "discount_pct": 0
+    },
+    {
+     "sku": "P009",
+     "qty": 3,
+     "price": 899.0,
+     "discount_pct": 15
+    },
+    {
+     "sku": "P013",
+     "qty": 2,
+     "price": 2399.0,
+     "discount_pct": 20
+    }
+   ]
+  }
+ ]
+}
